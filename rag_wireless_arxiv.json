@@ -1,0 +1,1730 @@
+[
+  {
+    "arxiv_id": "2511.21084v1",
+    "title": "5G Network Automation Using Local Large Language Models and Retrieval-Augmented Generation",
+    "summary": "This demonstration showcases the integration of a lightweight, locally deployed Large Language Model (LLaMA-3 8b Q-4b) empowered by retrieval augmented generation (RAG) to automate 5G network management, with a strong emphasis on privacy. By running the LLM on local or edge devices ,we eliminate the need for external APIs, ensuring that sensitive data remains secure and is not transmitted over the internet. Although lightweight models may not match the performance of more complex models like GPT-4, we enhance their efficiency and accuracy through RAG. RAG retrieves relevant information from a comprehensive database, enabling the LLM to generate more precise and effective network configurations based on natural language user input. This approach not only improves the accuracy of the generated configurations but also simplifies the process of creating and configuring private networks, making it accessible to users without extensive networking or programming experience. The objective of this demonstration is to highlight the potential of combining local LLMs and RAG to deliver secure, efficient, and adaptable 5G network solutions, paving the way for a future where 5G networks are both privacy-conscious and versatile across diverse user profiles.",
+    "authors": [
+      "Ahmadreza Majlesara",
+      "Ali Majlesi",
+      "Ali Mamaghani",
+      "Alireza Shokrani",
+      "Babak Hossein Khalaj"
+    ],
+    "published": "2025-11-26T06:08:47+00:00",
+    "updated": "2025-11-26T06:08:47+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2511.21084v1",
+    "entry_url": "http://arxiv.org/abs/2511.21084v1",
+    "comment": "4 pages, 1 figure, demonstrated on 6G Summit Abu Dhabi",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2511.20276v1",
+    "title": "LLM-Driven Transient Stability Assessment: From Automated Simulation to Neural Architecture Design",
+    "summary": "This paper presents an LLM-driven, end-to-end workflow that addresses the lack of automation and intelligence in power system transient stability assessment (TSA). The proposed agentic framework integrates large language models (LLMs) with a professional simulator (ANDES) to automatically generate and filter disturbance scenarios from natural language, and employs an LLM-driven Neural Network Design (LLM-NND) pipeline to autonomously design and optimize TSA models through performance-guided, closed-loop feedback. On the IEEE 39-bus system, the LLM-NND models achieve 93.71% test accuracy on four-class TSA with only 4.78M parameters, while maintaining real-time inference latency (less than 0.95 ms per sample). Compared with a manually designed DenseNet (25.9M parameters, 80.05% accuracy), the proposed approach jointly improves accuracy and efficiency. Ablation studies confirm that the synergy among domain-grounded retrieval, reasoning augmentation, and feedback mechanisms is essential for robust automation. The results demonstrate that LLM agents can reliably accelerate TSA research from scenario generation and data acquisition to model design and interpretation, offering a scalable paradigm that is readily extensible to other power system tasks such as optimal power flow, fault analysis, and market operations.",
+    "authors": [
+      "Lianzhe Hu",
+      "Yu Wang",
+      "Bikash Pal"
+    ],
+    "published": "2025-11-25T13:05:02+00:00",
+    "updated": "2025-11-25T13:05:02+00:00",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2511.20276v1",
+    "entry_url": "http://arxiv.org/abs/2511.20276v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2511.01305v1",
+    "title": "DeepSpecs: Expert-Level Questions Answering in 5G",
+    "summary": "5G technology enables mobile Internet access for billions of users. Answering expert-level questions about 5G specifications requires navigating thousands of pages of cross-referenced standards that evolve across releases. Existing retrieval-augmented generation (RAG) frameworks, including telecom-specific approaches, rely on semantic similarity and cannot reliably resolve cross-references or reason about specification evolution. We present DeepSpecs, a RAG system enhanced by structural and temporal reasoning via three metadata-rich databases: SpecDB (clause-aligned specification text), ChangeDB (line-level version diffs), and TDocDB (standardization meeting documents). DeepSpecs explicitly resolves cross-references by recursively retrieving referenced clauses through metadata lookup, and traces specification evolution by mining changes and linking them to Change Requests that document design rationale. We curate two 5G QA datasets: 573 expert-annotated real-world questions from practitioner forums and educational resources, and 350 evolution-focused questions derived from approved Change Requests. Across multiple LLM backends, DeepSpecs outperforms base models and state-of-the-art telecom RAG systems; ablations confirm that explicit cross-reference resolution and evolution-aware retrieval substantially improve answer quality, underscoring the value of modeling the structural and temporal properties of 5G standards.",
+    "authors": [
+      "Aman Ganapathy Manvattira",
+      "Yifei Xu",
+      "Ziyue Dang",
+      "Songwu Lu"
+    ],
+    "published": "2025-11-03T07:39:22+00:00",
+    "updated": "2025-11-03T07:39:22+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2511.01305v1",
+    "entry_url": "http://arxiv.org/abs/2511.01305v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2510.24242v1",
+    "title": "Enabling Near-realtime Remote Sensing via Satellite-Ground Collaboration of Large Vision-Language Models",
+    "summary": "Large vision-language models (LVLMs) have recently demonstrated great potential in remote sensing (RS) tasks (e.g., disaster monitoring) conducted by low Earth orbit (LEO) satellites. However, their deployment in real-world LEO satellite systems remains largely unexplored, hindered by limited onboard computing resources and brief satellite-ground contacts. We propose Grace, a satellite-ground collaborative system designed for near-realtime LVLM inference in RS tasks. Accordingly, we deploy compact LVLM on satellites for realtime inference, but larger ones on ground stations (GSs) to guarantee end-to-end performance. Grace is comprised of two main phases that are asynchronous satellite-GS Retrieval-Augmented Generation (RAG), and a task dispatch algorithm. Firstly, we still the knowledge archive of GS RAG to satellite archive with tailored adaptive update algorithm during limited satellite-ground data exchange period. Secondly, propose a confidence-based test algorithm that either processes the task onboard the satellite or offloads it to the GS. Extensive experiments based on real-world satellite orbital data show that Grace reduces the average latency by 76-95% compared to state-of-the-art methods, without compromising inference accuracy.",
+    "authors": [
+      "Zihan Li",
+      "Jiahao Yang",
+      "Yuxin Zhang",
+      "Zhe Chen",
+      "Yue Gao"
+    ],
+    "published": "2025-10-28T09:48:26+00:00",
+    "updated": "2025-10-28T09:48:26+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2510.24242v1",
+    "entry_url": "http://arxiv.org/abs/2510.24242v1",
+    "comment": "15 pages, 11 figures",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2510.13925v1",
+    "title": "An LLM-Powered AI Agent Framework for Holistic IoT Traffic Interpretation",
+    "summary": "Internet of Things (IoT) networks generate diverse and high-volume traffic that reflects both normal activity and potential threats. Deriving meaningful insight from such telemetry requires cross-layer interpretation of behaviors, protocols, and context rather than isolated detection. This work presents an LLM-powered AI agent framework that converts raw packet captures into structured and semantically enriched representations for interactive analysis. The framework integrates feature extraction, transformer-based anomaly detection, packet and flow summarization, threat intelligence enrichment, and retrieval-augmented question answering. An AI agent guided by a large language model performs reasoning over the indexed traffic artifacts, assembling evidence to produce accurate and human-readable interpretations. Experimental evaluation on multiple IoT captures and six open models shows that hybrid retrieval, which combines lexical and semantic search with reranking, substantially improves BLEU, ROUGE, METEOR, and BERTScore results compared with dense-only retrieval. System profiling further indicates low CPU, GPU, and memory overhead, demonstrating that the framework achieves holistic and efficient interpretation of IoT network traffic.",
+    "authors": [
+      "Daniel Adu Worae",
+      "Spyridon Mastorakis"
+    ],
+    "published": "2025-10-15T12:30:01+00:00",
+    "updated": "2025-10-15T12:30:01+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2510.13925v1",
+    "entry_url": "http://arxiv.org/abs/2510.13925v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2510.04488v1",
+    "title": "Multi-Agent Collaborative Intelligence: Dual-Dial Control for Reliable LLM Reasoning",
+    "summary": "Multi-agent debate often wastes compute by using a fixed adversarial stance, aggregating without deliberation, or stopping on heuristics. We introduce MACI, an active controller with two independent dials that decouple information from behavior: an information dial that gates evidence by quality, and a behavior dial that schedules contentiousness from exploration to consolidation. A moderator tracks disagreement, overlap, evidence quality, and argument quality, and halts when gains plateau. We provide theory-lite guarantees for nonincreasing dispersion and provable termination, with a budget-feasible scheduler. Across clinical diagnosis and news-bias tasks, MACI improves accuracy and calibration while reducing tokens, and converts residual uncertainty into precision RAG plans that specify what to retrieve next. We use a cross-family LLM judge (CRIT) as a conservative soft weight and stop signal, validated for order invariance and judge-swap stability; stability depends on using high-capability judges. MACI turns debate into a budget-aware, measurable, and provably terminating controller.",
+    "authors": [
+      "Edward Y. Chang",
+      "Ethan Y. Chang"
+    ],
+    "published": "2025-10-06T04:52:17+00:00",
+    "updated": "2025-10-06T04:52:17+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2510.04488v1",
+    "entry_url": "http://arxiv.org/abs/2510.04488v1",
+    "comment": "27 pages, 5 figures, 21 tables",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2510.01558v1",
+    "title": "CardioRAG: A Retrieval-Augmented Generation Framework for Multimodal Chagas Disease Detection",
+    "summary": "Chagas disease affects nearly 6 million people worldwide, with Chagas cardiomyopathy representing its most severe complication. In regions where serological testing capacity is limited, AI-enhanced electrocardiogram (ECG) screening provides a critical diagnostic alternative. However, existing machine learning approaches face challenges such as limited accuracy, reliance on large labeled datasets, and more importantly, weak integration with evidence-based clinical diagnostic indicators. We propose a retrieval-augmented generation framework, CardioRAG, integrating large language models with interpretable ECG-based clinical features, including right bundle branch block, left anterior fascicular block, and heart rate variability metrics. The framework uses variational autoencoder-learned representations for semantic case retrieval, providing contextual cases to guide clinical reasoning. Evaluation demonstrated high recall performance of 89.80%, with a maximum F1 score of 0.68 for effective identification of positive cases requiring prioritized serological testing. CardioRAG provides an interpretable, clinical evidence-based approach particularly valuable for resource-limited settings, demonstrating a pathway for embedding clinical indicators into trustworthy medical AI systems.",
+    "authors": [
+      "Zhengyang Shen",
+      "Xuehao Zhai",
+      "Hua Tu",
+      "Mayue Shi"
+    ],
+    "published": "2025-10-02T01:02:04+00:00",
+    "updated": "2025-10-02T01:02:04+00:00",
+    "primary_category": "cs.CE",
+    "categories": [
+      "cs.CE",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2510.01558v1",
+    "entry_url": "http://arxiv.org/abs/2510.01558v1",
+    "comment": "4 pages, 2 figures. Accepted for oral presentation at the 52nd international Computing in Cardiology Conference (CinC2025)",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.25736v1",
+    "title": "Think Less, Label Better: Multi-Stage Domain-Grounded Synthetic Data Generation for Fine-Tuning Large Language Models in Telecommunications",
+    "summary": "The success of large language models (LLMs) depends heavily on large-scale, high-quality instruction-following and reinforcement datasets. However, generating such data through human annotation is prohibitively time-consuming particularly for domain-specific tasks like telecom network troubleshooting, where accurate responses require deep technical expertise and contextual understanding. In this paper, we present a fully automated, retrieval-augmented pipeline for generating synthetic question-answer (QA) pairs grounded in structured domain knowledge. Our multi-stage framework integrates a retriever, base generator, and refinement model to synthesize and enhance QA pairs using documents retrieved from a domain-specific knowledge graph. To ensure data quality, we employ customized RAGAS-based scoring to filter low-quality samples, producing a high-quality dataset suitable for reinforcement fine-tuning (RFT). We demonstrate our approach in a real-world telecom scenario focused on radio access network (RAN) troubleshooting. The resulting pipeline generates complex, context-rich troubleshooting solution plans without human intervention. This work offers a scalable solution for building instruction and reinforcement datasets in specialized domains, significantly reducing dependence on manual labeling while maintaining high technical fidelity.",
+    "authors": [
+      "Chenhua Shi",
+      "Gregor Macdonald",
+      "Bhavika Jalli",
+      "Wanlu Lei",
+      "John Zou",
+      "Mridul Jain",
+      "Joji Philip"
+    ],
+    "published": "2025-09-30T03:49:57+00:00",
+    "updated": "2025-09-30T03:49:57+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IT",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.25736v1",
+    "entry_url": "http://arxiv.org/abs/2509.25736v1",
+    "comment": "6 pages, 6 figures, 5 tables",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.22834v1",
+    "title": "Bridging Language Models and Formal Methods for Intent-Driven Optical Network Design",
+    "summary": "Intent-Based Networking (IBN) aims to simplify network management by enabling users to specify high-level goals that drive automated network design and configuration. However, translating informal natural-language intents into formally correct optical network topologies remains challenging due to inherent ambiguity and lack of rigor in Large Language Models (LLMs). To address this, we propose a novel hybrid pipeline that integrates LLM-based intent parsing, formal methods, and Optical Retrieval-Augmented Generation (RAG). By enriching design decisions with domain-specific optical standards and systematically incorporating symbolic reasoning and verification techniques, our pipeline generates explainable, verifiable, and trustworthy optical network designs. This approach significantly advances IBN by ensuring reliability and correctness, essential for mission-critical networking tasks.",
+    "authors": [
+      "Anis Bekri",
+      "Amar Abane",
+      "Abdella Battou",
+      "Saddek Bensalem"
+    ],
+    "published": "2025-09-26T18:38:53+00:00",
+    "updated": "2025-09-26T18:38:53+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.22834v1",
+    "entry_url": "http://arxiv.org/abs/2509.22834v1",
+    "comment": "Accepted at AICCSA 2025",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.21634v2",
+    "title": "MobiLLM: An Agentic AI Framework for Closed-Loop Threat Mitigation in 6G Open RANs",
+    "summary": "The evolution toward 6G networks is being accelerated by the Open Radio Access Network (O-RAN) paradigm -- an open, interoperable architecture that enables intelligent, modular applications across public telecom and private enterprise domains. While this openness creates unprecedented opportunities for innovation, it also expands the attack surface, demanding resilient, low-cost, and autonomous security solutions. Legacy defenses remain largely reactive, labor-intensive, and inadequate for the scale and complexity of next-generation systems. Current O-RAN applications focus mainly on network optimization or passive threat detection, with limited capability for closed-loop, automated response.\n  To address this critical gap, we present an agentic AI framework for fully automated, end-to-end threat mitigation in 6G O-RAN environments. MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs). The framework features a Threat Analysis Agent for real-time data triage, a Threat Classification Agent that uses Retrieval-Augmented Generation (RAG) to map anomalies to specific countermeasures, and a Threat Response Agent that safely operationalizes mitigation actions via O-RAN control interfaces. Grounded in trusted knowledge bases such as the MITRE FiGHT framework and 3GPP specifications, and equipped with robust safety guardrails, MobiLLM provides a blueprint for trustworthy AI-driven network security. Initial evaluations demonstrate that MobiLLM can effectively identify and orchestrate complex mitigation strategies, significantly reducing response latency and showcasing the feasibility of autonomous security operations in 6G.",
+    "authors": [
+      "Prakhar Sharma",
+      "Haohuang Wen",
+      "Vinod Yegneswaran",
+      "Ashish Gehani",
+      "Phillip Porras",
+      "Zhiqiang Lin"
+    ],
+    "published": "2025-09-25T21:49:43+00:00",
+    "updated": "2025-10-03T17:43:57+00:00",
+    "primary_category": "cs.CR",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.21634v2",
+    "entry_url": "http://arxiv.org/abs/2509.21634v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.21026v1",
+    "title": "A Novel Integrated Architecture for Intent Based Approach and Zero Touch Networks",
+    "summary": "The transition to Sixth Generation (6G) networks presents challenges in managing quality of service (QoS) of diverse applications and achieving Service Level Agreements (SLAs) under varying network conditions. Hence, network management must be automated with the help of Machine Learning (ML) and Artificial Intelligence (AI) to achieve real-time requirements. Zero touch network (ZTN) is one of the frameworks to automate network management with mechanisms such as closed loop control to ensure that the goals are met perpetually. Intent- Based Networking (IBN) specifies the user intents with diverse network requirements or goals which are then translated into specific network configurations and actions. This paper presents a novel architecture for integrating IBN and ZTN to serve the intent goals. Users provides the intent in the form of natural language, e.g., English, which is then translated using natural language processing (NLP) techniques (e.g., retrieval augmented generation (RAG)) into Network Intent LanguagE (Nile). The Nile intent is then passed on to the BiLSTM and Q-learning based ZTN closed loop framework as a goal which maintains the intent under varying network conditions. Thus, the proposed architecture can work autonomously to ensure the network performance goal is met by just specifying the user intent in English. The integrated architecture is also implemented on a testbed using OpenAirInterface (OAI). Additionally, to evaluate the architecture, an optimization problem is formulated which evaluated with Monte Carlo simulations. Results demonstrate how ZTN can help achieve the bandwidth goals autonomously set by user intent. The simulation and the testbed results are compared and they show similar trend. Mean Opinion Score (MOS) for Quality of Experience (QoE) is also measured to indicate the user satisfaction of the intent.",
+    "authors": [
+      "Neelam Gupta",
+      "Dibakar Das",
+      "Tamizhelakkiya K",
+      "Uma Maheswari Natarajan",
+      "Sharvari Ravindran",
+      "Komal Sharma",
+      "Jyotsna Bapat",
+      "Debabrata Das"
+    ],
+    "published": "2025-09-25T11:35:27+00:00",
+    "updated": "2025-09-25T11:35:27+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.ET"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.21026v1",
+    "entry_url": "http://arxiv.org/abs/2509.21026v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.17197v2",
+    "title": "SignalLLM: A General-Purpose LLM Agent Framework for Automated Signal Processing",
+    "summary": "Modern signal processing (SP) pipelines, whether model-based or data-driven, often constrained by complex and fragmented workflow, rely heavily on expert knowledge and manual engineering, and struggle with adaptability and generalization under limited data. In contrast, Large Language Models (LLMs) offer strong reasoning capabilities, broad general-purpose knowledge, in-context learning, and cross-modal transfer abilities, positioning them as powerful tools for automating and generalizing SP workflows. Motivated by these potentials, we introduce SignalLLM, the first general-purpose LLM-based agent framework for general SP tasks. Unlike prior LLM-based SP approaches that are limited to narrow applications or tricky prompting, SignalLLM introduces a principled, modular architecture. It decomposes high-level SP goals into structured subtasks via in-context learning and domain-specific retrieval, followed by hierarchical planning through adaptive retrieval-augmented generation (RAG) and refinement; these subtasks are then executed through prompt-based reasoning, cross-modal reasoning, code synthesis, model invocation, or data-driven LLM-assisted modeling. Its generalizable design enables the flexible selection of problem solving strategies across different signal modalities, task types, and data conditions. We demonstrate the versatility and effectiveness of SignalLLM through five representative tasks in communication and sensing, such as radar target detection, human activity recognition, and text compression. Experimental results show superior performance over traditional and existing LLM-based methods, particularly in few-shot and zero-shot settings.",
+    "authors": [
+      "Junlong Ke",
+      "Qiying Hu",
+      "Shenghai Yuan",
+      "Yuecong Xu",
+      "Jianfei Yang"
+    ],
+    "published": "2025-09-21T18:54:54+00:00",
+    "updated": "2025-10-30T15:26:13+00:00",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.17197v2",
+    "entry_url": "http://arxiv.org/abs/2509.17197v2",
+    "comment": "11 pages",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.14623v1",
+    "title": "Automating Modelica Module Generation Using Large Language Models: A Case Study on Building Control Description Language",
+    "summary": "Dynamic energy systems and controls require advanced modeling frameworks to design and test supervisory and fault tolerant strategies. Modelica is a widely used equation based language, but developing control modules is labor intensive and requires specialized expertise. This paper examines the use of large language models (LLMs) to automate the generation of Control Description Language modules in the Building Modelica Library as a case study. We developed a structured workflow that combines standardized prompt scaffolds, library aware grounding, automated compilation with OpenModelica, and human in the loop evaluation. Experiments were carried out on four basic logic tasks (And, Or, Not, and Switch) and five control modules (chiller enable/disable, bypass valve control, cooling tower fan speed, plant requests, and relief damper control). The results showed that GPT 4o failed to produce executable Modelica code in zero shot mode, while Claude Sonnet 4 achieved up to full success for basic logic blocks with carefully engineered prompts. For control modules, success rates reached 83 percent, and failed outputs required medium level human repair (estimated one to eight hours). Retrieval augmented generation often produced mismatches in module selection (for example, And retrieved as Or), while a deterministic hard rule search strategy avoided these errors. Human evaluation also outperformed AI evaluation, since current LLMs cannot assess simulation results or validate behavioral correctness. Despite these limitations, the LLM assisted workflow reduced the average development time from 10 to 20 hours down to 4 to 6 hours per module, corresponding to 40 to 60 percent time savings. These results highlight both the potential and current limitations of LLM assisted Modelica generation, and point to future research in pre simulation validation, stronger grounding, and closed loop evaluation.",
+    "authors": [
+      "Hanlong Wan",
+      "Xing Lu",
+      "Yan Chen",
+      "Karthik Devaprasad",
+      "Laura Hinkle"
+    ],
+    "published": "2025-09-18T05:07:17+00:00",
+    "updated": "2025-09-18T05:07:17+00:00",
+    "primary_category": "cs.SE",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.PL",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.14623v1",
+    "entry_url": "http://arxiv.org/abs/2509.14623v1",
+    "comment": "This is the pre-peer-review version of a journal paper; the repo is available at: https://github.com/pnnl/prompt2control",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.19341v2",
+    "title": "Fine-Grained AI Model Caching and Downloading With Coordinated Multipoint Broadcasting in Multi-Cell Edge Networks",
+    "summary": "6G networks are envisioned to support on-demand AI model downloading to accommodate diverse inference requirements of end users. By proactively caching models at edge nodes, users can retrieve the requested models with low latency for on-device AI inference. However, the substantial size of contemporary AI models poses significant challenges for edge caching under limited storage capacity, as well as for the concurrent delivery of heterogeneous models over wireless channels. To address these challenges, we propose a fine-grained AI model caching and downloading system that exploits parameter reusability, stemming from the common practice of fine-tuning task-specific models from a shared pre-trained model with frozen parameters. This system selectively caches model parameter blocks (PBs) at edge nodes, eliminating redundant storage of reusable parameters across different cached models. Additionally, it incorporates coordinated multipoint (CoMP) broadcasting to simultaneously deliver reusable PBs to multiple users, thereby enhancing downlink spectrum utilization. Under this arrangement, we formulate a model downloading delay minimization problem to jointly optimize PB caching, migration (among edge nodes), and broadcasting beamforming. To tackle this intractable problem, we develop a distributed multi-agent learning framework that enables edge nodes to explicitly learn mutual influence among their actions, thereby facilitating cooperation. Furthermore, a data augmentation approach is proposed to adaptively generate synthetic training samples through a predictive model, boosting sample efficiency and accelerating policy learning. Both theoretical analysis and simulation experiments validate the superior convergence performance of the proposed learning framework.",
+    "authors": [
+      "Yang Fu",
+      "Peng Qin",
+      "Yueyue Zhang",
+      "Pao Cheng",
+      "Jun Lu",
+      "Yifei Wang"
+    ],
+    "published": "2025-09-16T09:14:15+00:00",
+    "updated": "2025-10-06T13:23:04+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.19341v2",
+    "entry_url": "http://arxiv.org/abs/2509.19341v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.11054v1",
+    "title": "Rate-Distortion Limits for Multimodal Retrieval: Theory, Optimal Codes, and Finite-Sample Guarantees",
+    "summary": "We establish the first information-theoretic limits for multimodal retrieval. Casting ranking as lossy source coding, we derive a single-letter rate-distortion function $R(D)$ for reciprocal-rank distortion and prove a converse bound that splits into a modality-balanced term plus a skew penalty $κ\\,ΔH$ capturing entropy imbalance and cross-modal redundancy. We then construct an explicit entropy-weighted stochastic quantizer with an adaptive, per-modality temperature decoder; a Blahut-Arimoto argument shows this scheme achieves distortion within $O(n^{-1})$ of $R(D)$ using $n$ training triples. A VC-type analysis yields the first finite-sample excess-risk bound whose complexity scales sub-linearly in both the number of modalities and the entropy gap. Experiments on controlled Gaussian mixtures and Flickr30k confirm that our adaptive codes sit within two percentage points of the theoretical frontier, while fixed-temperature and naive CLIP baselines lag significantly. Taken together, our results give a principled answer to \"how many bits per query are necessary\" for high-quality multimodal retrieval and provide design guidance for entropy-aware contrastive objectives, continual-learning retrievers, and retrieval-augmented generators.",
+    "authors": [
+      "Thomas Y. Chen"
+    ],
+    "published": "2025-09-14T02:45:56+00:00",
+    "updated": "2025-09-14T02:45:56+00:00",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.11054v1",
+    "entry_url": "http://arxiv.org/abs/2509.11054v1",
+    "comment": "ICCV MRR 2025",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2509.04801v1",
+    "title": "KGRAG-SC: Knowledge Graph RAG-Assisted Semantic Communication",
+    "summary": "The state-of-the-art semantic communication (SC) schemes typically rely on end-to-end deep learning frameworks that lack interpretability and struggle with robust semantic selection and reconstruction under noisy conditions. To address this issue, this paper presents KGRAG-SC, a knowledge graph-assisted SC framework that leverages retrieval-augmented generation principles. KGRAG-SC employs a multi-dimensional knowledge graph, enabling efficient semantic extraction through community-guided entity linking and GraphRAG-assisted processing. The transmitter constructs minimal connected subgraphs that capture essential semantic relationships and transmits only compact entity indices rather than full text or semantic triples. An importance-aware adaptive transmission strategy provides unequal error protection based on structural centrality metrics, prioritizing critical semantic elements under adverse channel conditions. At the receiver, large language models perform knowledge-driven text reconstruction using the shared knowledge graph as structured context, ensuring robust semantic recovery even with partial information loss. Experimental results demonstrate that KGRAG-SC achieves superior semantic fidelity in low Signal-to-Noise Ratio (SNR) conditions while significantly reducing transmission overhead compared to traditional communication methods, highlighting the effectiveness of integrating structured knowledge representation with generative language models for SC systems.",
+    "authors": [
+      "Dayu Fan",
+      "Rui Meng",
+      "Song Gao",
+      "Xiaodong Xu"
+    ],
+    "published": "2025-09-05T04:33:12+00:00",
+    "updated": "2025-09-05T04:33:12+00:00",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.04801v1",
+    "entry_url": "http://arxiv.org/abs/2509.04801v1",
+    "comment": "7 pages,4 figures,conference",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2508.16379v1",
+    "title": "Agentic AI Empowered Multi-UAV Trajectory Optimization in Low-Altitude Economy Networks",
+    "summary": "This paper proposes a novel Agentic Retrieval-augmented generation with Mamba-Attention Integrated Transformer (ARMAIT) framework for multi-Unmanned Aerial Vehicle (UAV) trajectory optimization. The framework is built upon Large Language Models (LLMs), incorporating Retrieval-Augmented Generation (RAG) empowered by Agentic AI and integrated with a UAV-specific knowledge base. Through the Agentic RAG, the LLM autonomously interprets high-level task requirements and identifies the key components necessary for trajectory optimization, including model inputs and outputs, network architecture, reward functions, and task constraints. To support efficient modeling across different system scales, we introduce the Mamba-Attention Integrated Transformer (MAIT), a hybrid neural architecture that combines the long-range dependency modeling capability of attention mechanisms with the efficient temporal dynamic representation of Mamba. Furthermore, a Trajectory-Group Relative Policy Optimization (T-GRPO) method is proposed to achieve unified policy gradient optimization in both discrete and continuous trajectory spaces for MAIT training. Extensive experimental results validate the feasibility and effectiveness of the proposed ARMAIT framework.",
+    "authors": [
+      "Feibo Jiang",
+      "Li Dong",
+      "Xitao Pan",
+      "Kezhi Wang",
+      "Cunhua Pan"
+    ],
+    "published": "2025-08-22T13:34:49+00:00",
+    "updated": "2025-08-22T13:34:49+00:00",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2508.16379v1",
+    "entry_url": "http://arxiv.org/abs/2508.16379v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2508.14300v1",
+    "title": "MultiFuzz: A Dense Retrieval-based Multi-Agent System for Network Protocol Fuzzing",
+    "summary": "Traditional protocol fuzzing techniques, such as those employed by AFL-based systems, often lack effectiveness due to a limited semantic understanding of complex protocol grammars and rigid seed mutation strategies. Recent works, such as ChatAFL, have integrated Large Language Models (LLMs) to guide protocol fuzzing and address these limitations, pushing protocol fuzzers to wider exploration of the protocol state space. But ChatAFL still faces issues like unreliable output, LLM hallucinations, and assumptions of LLM knowledge about protocol specifications. This paper introduces MultiFuzz, a novel dense retrieval-based multi-agent system designed to overcome these limitations by integrating semantic-aware context retrieval, specialized agents, and structured tool-assisted reasoning. MultiFuzz utilizes agentic chunks of protocol documentation (RFC Documents) to build embeddings in a vector database for a retrieval-augmented generation (RAG) pipeline, enabling agents to generate more reliable and structured outputs, enhancing the fuzzer in mutating protocol messages with enhanced state coverage and adherence to syntactic constraints. The framework decomposes the fuzzing process into modular groups of agents that collaborate through chain-of-thought reasoning to dynamically adapt fuzzing strategies based on the retrieved contextual knowledge. Experimental evaluations on the Real-Time Streaming Protocol (RTSP) demonstrate that MultiFuzz significantly improves branch coverage and explores deeper protocol states and transitions over state-of-the-art (SOTA) fuzzers such as NSFuzz, AFLNet, and ChatAFL. By combining dense retrieval, agentic coordination, and language model reasoning, MultiFuzz establishes a new paradigm in autonomous protocol fuzzing, offering a scalable and extensible foundation for future research in intelligent agentic-based fuzzing systems.",
+    "authors": [
+      "Youssef Maklad",
+      "Fares Wael",
+      "Ali Hamdi",
+      "Wael Elsersy",
+      "Khaled Shaban"
+    ],
+    "published": "2025-08-19T22:42:04+00:00",
+    "updated": "2025-08-19T22:42:04+00:00",
+    "primary_category": "cs.CR",
+    "categories": [
+      "cs.CR",
+      "cs.CL",
+      "cs.MA",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2508.14300v1",
+    "entry_url": "http://arxiv.org/abs/2508.14300v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2508.13920v1",
+    "title": "LLMind 2.0: Distributed IoT Automation with Natural Language M2M Communication and Lightweight LLM Agents",
+    "summary": "Recent advances in large language models (LLMs) have sparked interest in their application to IoT and automation systems, particularly for facilitating device management through natural language instructions. However, existing centralized approaches face significant scalability challenges when managing and coordinating the collaboration between IoT devices of diverse capabilities in large-scale heterogeneous IoT systems. This paper introduces LLMind 2.0, a distributed IoT automation framework that addresses the scalability challenges through lightweight LLM-empowered device agents via natural language-based machine-to-machine (M2M) communication. Unlike previous LLM-controlled automation systems that rely on a centralized coordinator to generate device-specific code to be executed on individual devices, LLMind 2.0 distributes intelligence across individual devices through lightweight LLMs embedded in IoT devices. The central coordinator translates human instructions into simple subtasks described in natural human language, which are then processed by device-specific agents to generate device-specific code locally at the associated devices. This approach transcends device heterogeneity barriers by using natural language as a unified communication medium, enabling seamless collaboration between devices from different manufacturers. The system incorporates several key innovations: a Retrieval-Augmented Generation (RAG) mechanism for accurate subtask-to-API mapping, fine-tuned lightweight LLMs for reliable code generation, and a finite state machine-based task execution framework. Experimental validation in multi-robot warehouse scenarios and real-world WiFi network deployments demonstrates significant improvements in scalability, reliability, and privacy protection compared to the centralized approach.",
+    "authors": [
+      "Yuyang Du",
+      "Qun Yang",
+      "Liujianfu Wang",
+      "Jingqi Lin",
+      "Hongwei Cui",
+      "Soung Chang Liew"
+    ],
+    "published": "2025-08-19T15:17:31+00:00",
+    "updated": "2025-08-19T15:17:31+00:00",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2508.13920v1",
+    "entry_url": "http://arxiv.org/abs/2508.13920v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2508.09159v2",
+    "title": "Agoran: An Agentic Open Marketplace for 6G RAN Automation",
+    "summary": "Next-generation mobile networks must reconcile the often-conflicting goals of multiple service owners. However, today's network slice controllers remain rigid, policy-bound, and unaware of the business context. We introduce Agoran Service and Resource Broker (SRB), an agentic marketplace that brings stakeholders directly into the operational loop. Inspired by the ancient Greek agora, Agoran distributes authority across three autonomous AI branches: a Legislative branch that answers compliance queries using retrieval-augmented Large Language Models (LLMs); an Executive branch that maintains real-time situational awareness through a watcher-updated vector database; and a Judicial branch that evaluates each agent message with a rule-based Trust Score, while arbitrating LLMs detect malicious behavior and apply real-time incentives to restore trust. Stakeholder-side Negotiation Agents and the SRB-side Mediator Agent negotiate feasible, Pareto-optimal offers produced by a multi-objective optimizer, reaching a consensus intent in a single round, which is then deployed to Open and AI RAN controllers. Deployed on a private 5G testbed and evaluated with realistic traces of vehicle mobility, Agoran achieved significant gains: (i) a 37% increase in throughput of eMBB slices, (ii) a 73% reduction in latency of URLLC slices, and concurrently (iii) an end-to-end 8.3% saving in PRB usage compared to a static baseline. An 1B-parameter Llama model, fine-tuned for five minutes on 100 GPT-4 dialogues, recovers approximately 80% of GPT-4.1's decision quality, while operating within 6 GiB of memory and converging in only 1.3 seconds. These results establish Agoran as a concrete, standards-aligned path toward ultra-flexible, stakeholder-centric 6G networks. A live demo is presented https://www.youtube.com/watch?v=h7vEyMu2f5w\\&ab_channel=BubbleRAN.",
+    "authors": [
+      "Ilias Chatzistefanidis",
+      "Navid Nikaein",
+      "Andrea Leone",
+      "Ali Maatouk",
+      "Leandros Tassiulas",
+      "Roberto Morabito",
+      "Ioannis Pitsiorlas",
+      "Marios Kountouris"
+    ],
+    "published": "2025-08-05T12:17:03+00:00",
+    "updated": "2025-08-21T12:56:00+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2508.09159v2",
+    "entry_url": "http://arxiv.org/abs/2508.09159v2",
+    "comment": "Pre-print submitted to Computer Networks AI-for-6G",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2508.04714v2",
+    "title": "Prescriptive Agents based on RAG for Automated Maintenance (PARAM)",
+    "summary": "Industrial machinery maintenance requires timely intervention to prevent catastrophic failures and optimize operational efficiency. This paper presents an integrated Large Language Model (LLM)-based intelligent system for prescriptive maintenance that extends beyond traditional anomaly detection to provide actionable maintenance recommendations. Building upon our prior LAMP framework for numerical data analysis, we develop a comprehensive solution that combines bearing vibration frequency analysis with multi agentic generation for intelligent maintenance planning. Our approach serializes bearing vibration data (BPFO, BPFI, BSF, FTF frequencies) into natural language for LLM processing, enabling few-shot anomaly detection with high accuracy. The system classifies fault types (inner race, outer race, ball/roller, cage faults) and assesses severity levels. A multi-agentic component processes maintenance manuals using vector embeddings and semantic search, while also conducting web searches to retrieve comprehensive procedural knowledge and access up-to-date maintenance practices for more accurate and in-depth recommendations. The Gemini model then generates structured maintenance recommendations includes immediate actions, inspection checklists, corrective measures, parts requirements, and timeline specifications. Experimental validation in bearing vibration datasets demonstrates effective anomaly detection and contextually relevant maintenance guidance. The system successfully bridges the gap between condition monitoring and actionable maintenance planning, providing industrial practitioners with intelligent decision support. This work advances the application of LLMs in industrial maintenance, offering a scalable framework for prescriptive maintenance across machinery components and industrial sectors.",
+    "authors": [
+      "Chitranshu Harbola",
+      "Anupam Purwar"
+    ],
+    "published": "2025-07-28T14:22:19+00:00",
+    "updated": "2025-08-20T19:08:28+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.MA",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2508.04714v2",
+    "entry_url": "http://arxiv.org/abs/2508.04714v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2507.15266v1",
+    "title": "VLM-UDMC: VLM-Enhanced Unified Decision-Making and Motion Control for Urban Autonomous Driving",
+    "summary": "Scene understanding and risk-aware attentions are crucial for human drivers to make safe and effective driving decisions. To imitate this cognitive ability in urban autonomous driving while ensuring the transparency and interpretability, we propose a vision-language model (VLM)-enhanced unified decision-making and motion control framework, named VLM-UDMC. This framework incorporates scene reasoning and risk-aware insights into an upper-level slow system, which dynamically reconfigures the optimal motion planning for the downstream fast system. The reconfiguration is based on real-time environmental changes, which are encoded through context-aware potential functions. More specifically, the upper-level slow system employs a two-step reasoning policy with Retrieval-Augmented Generation (RAG), leveraging foundation models to process multimodal inputs and retrieve contextual knowledge, thereby generating risk-aware insights. Meanwhile, a lightweight multi-kernel decomposed LSTM provides real-time trajectory predictions for heterogeneous traffic participants by extracting smoother trend representations for short-horizon trajectory prediction. The effectiveness of the proposed VLM-UDMC framework is verified via both simulations and real-world experiments with a full-size autonomous vehicle. It is demonstrated that the presented VLM-UDMC effectively leverages scene understanding and attention decomposition for rational driving decisions, thus improving the overall urban driving performance. Our open-source project is available at https://github.com/henryhcliu/vlmudmc.git.",
+    "authors": [
+      "Haichao Liu",
+      "Haoren Guo",
+      "Pei Liu",
+      "Benshan Ma",
+      "Yuxiang Zhang",
+      "Jun Ma",
+      "Tong Heng Lee"
+    ],
+    "published": "2025-07-21T06:06:27+00:00",
+    "updated": "2025-07-21T06:06:27+00:00",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.15266v1",
+    "entry_url": "http://arxiv.org/abs/2507.15266v1",
+    "comment": "14 pages, 12 figures",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2507.21125v1",
+    "title": "RATE: An LLM-Powered Retrieval Augmented Generation Technology-Extraction Pipeline",
+    "summary": "In an era of radical technology transformations, technology maps play a crucial role in enhancing decision making. These maps heavily rely on automated methods of technology extraction. This paper introduces Retrieval Augmented Technology Extraction (RATE), a Large Language Model (LLM) based pipeline for automated technology extraction from scientific literature. RATE combines Retrieval Augmented Generation (RAG) with multi-definition LLM-based validation. This hybrid method results in high recall in candidate generation alongside with high precision in candidate filtering. While the pipeline is designed to be general and widely applicable, we demonstrate its use on 678 research articles focused on Brain-Computer Interfaces (BCIs) and Extended Reality (XR) as a case study. Consequently, The validated technology terms by RATE were mapped into a co-occurrence network, revealing thematic clusters and structural features of the research landscape. For the purpose of evaluation, a gold standard dataset of technologies in 70 selected random articles had been curated by the experts. In addition, a technology extraction model based on Bidirectional Encoder Representations of Transformers (BERT) was used as a comparative method. RATE achieved F1-score of 91.27%, Significantly outperforming BERT with F1-score of 53.73%. Our findings highlight the promise of definition-driven LLM methods for technology extraction and mapping. They also offer new insights into emerging trends within the BCI-XR field. The source code is available https://github.com/AryaAftab/RATE",
+    "authors": [
+      "Karan Mirhosseini",
+      "Arya Aftab",
+      "Alireza Sheikh"
+    ],
+    "published": "2025-07-19T19:00:27+00:00",
+    "updated": "2025-07-19T19:00:27+00:00",
+    "primary_category": "cs.IR",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.21125v1",
+    "entry_url": "http://arxiv.org/abs/2507.21125v1",
+    "comment": "9 pages, 4 figures, 1 table",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2507.11894v1",
+    "title": "Context-Aware Search and Retrieval Over Erasure Channels",
+    "summary": "This paper introduces and analyzes a search and retrieval model that adopts key semantic communication principles from retrieval-augmented generation. We specifically present an information-theoretic analysis of a remote document retrieval system operating over a symbol erasure channel. The proposed model encodes the feature vector of a query, derived from term-frequency weights of a language corpus by using a repetition code with an adaptive rate dependent on the contextual importance of the terms. At the decoder, we select between two documents based on the contextual closeness of the recovered query. By leveraging a jointly Gaussian approximation for both the true and reconstructed similarity scores, we derive an explicit expression for the retrieval error probability, i.e., the probability under which the less similar document is selected. Numerical simulations on synthetic and real-world data (Google NQ) confirm the validity of the analysis. They further demonstrate that assigning greater redundancy to critical features effectively reduces the error rate, highlighting the effectiveness of semantic-aware feature encoding in error-prone communication settings.",
+    "authors": [
+      "Sara Ghasvarianjahromi",
+      "Yauhen Yakimenka",
+      "Jörg Kliewer"
+    ],
+    "published": "2025-07-16T04:21:46+00:00",
+    "updated": "2025-07-16T04:21:46+00:00",
+    "primary_category": "cs.IR",
+    "categories": [
+      "cs.IR",
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.11894v1",
+    "entry_url": "http://arxiv.org/abs/2507.11894v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2507.03608v2",
+    "title": "Benchmarking Vector, Graph and Hybrid Retrieval Augmented Generation (RAG) Pipelines for Open Radio Access Networks (ORAN)",
+    "summary": "Generative AI (GenAI) is expected to play a pivotal role in enabling autonomous optimization in future wireless networks. Within the ORAN architecture, Large Language Models (LLMs) can be specialized to generate xApps and rApps by leveraging specifications and API definitions from the RAN Intelligent Controller (RIC) platform. However, fine-tuning base LLMs for telecom-specific tasks remains expensive and resource-intensive. Retrieval-Augmented Generation (RAG) offers a practical alternative through in-context learning, enabling domain adaptation without full retraining. While traditional RAG systems rely on vector-based retrieval, emerging variants such as GraphRAG and Hybrid GraphRAG incorporate knowledge graphs or dual retrieval strategies to support multi-hop reasoning and improve factual grounding. Despite their promise, these methods lack systematic, metric-driven evaluations, particularly in high-stakes domains such as ORAN. In this study, we conduct a comparative evaluation of Vector RAG, GraphRAG, and Hybrid GraphRAG using ORAN specifications. We assess performance across varying question complexities using established generation metrics: faithfulness, answer relevance, context relevance, and factual correctness. Results show that both GraphRAG and Hybrid GraphRAG outperform traditional RAG. Hybrid GraphRAG improves factual correctness by 8%, while GraphRAG improves context relevance by 11%.",
+    "authors": [
+      "Sarat Ahmad",
+      "Zeinab Nezami",
+      "Maryam Hafeez",
+      "Syed Ali Raza Zaidi"
+    ],
+    "published": "2025-07-04T14:31:30+00:00",
+    "updated": "2025-08-20T08:37:28+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.DC",
+      "cs.ET",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.03608v2",
+    "entry_url": "http://arxiv.org/abs/2507.03608v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2506.20598v1",
+    "title": "Fine-Tuning and Prompt Engineering of LLMs, for the Creation of Multi-Agent AI for Addressing Sustainable Protein Production Challenges",
+    "summary": "The global demand for sustainable protein sources has accelerated the need for intelligent tools that can rapidly process and synthesise domain-specific scientific knowledge. In this study, we present a proof-of-concept multi-agent Artificial Intelligence (AI) framework designed to support sustainable protein production research, with an initial focus on microbial protein sources. Our Retrieval-Augmented Generation (RAG)-oriented system consists of two GPT-based LLM agents: (1) a literature search agent that retrieves relevant scientific literature on microbial protein production for a specified microbial strain, and (2) an information extraction agent that processes the retrieved content to extract relevant biological and chemical information. Two parallel methodologies, fine-tuning and prompt engineering, were explored for agent optimisation. Both methods demonstrated effectiveness at improving the performance of the information extraction agent in terms of transformer-based cosine similarity scores between obtained and ideal outputs. Mean cosine similarity scores were increased by up to 25%, while universally reaching mean scores of $\\geq 0.89$ against ideal output text. Fine-tuning overall improved the mean scores to a greater extent (consistently of $\\geq 0.94$) compared to prompt engineering, although lower statistical uncertainties were observed with the latter approach. A user interface was developed and published for enabling the use of the multi-agent AI system, alongside preliminary exploration of additional chemical safety-based search capabilities",
+    "authors": [
+      "Alexander D. Kalian",
+      "Jaewook Lee",
+      "Stefan P. Johannesson",
+      "Lennart Otte",
+      "Christer Hogstrand",
+      "Miao Guo"
+    ],
+    "published": "2025-06-25T16:37:46+00:00",
+    "updated": "2025-06-25T16:37:46+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2506.20598v1",
+    "entry_url": "http://arxiv.org/abs/2506.20598v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2506.15947v1",
+    "title": "HybridRAG-based LLM Agents for Low-Carbon Optimization in Low-Altitude Economy Networks",
+    "summary": "Low-Altitude Economy Networks (LAENets) are emerging as a promising paradigm to support various low-altitude services through integrated air-ground infrastructure. To satisfy low-latency and high-computation demands, the integration of Unmanned Aerial Vehicles (UAVs) with Mobile Edge Computing (MEC) systems plays a vital role, which offloads computing tasks from terminal devices to nearby UAVs, enabling flexible and resilient service provisions for ground users. To promote the development of LAENets, it is significant to achieve low-carbon multi-UAV-assisted MEC networks. However, several challenges hinder this implementation, including the complexity of multi-dimensional UAV modeling and the difficulty of multi-objective coupled optimization. To this end, this paper proposes a novel Retrieval Augmented Generation (RAG)-based Large Language Model (LLM) agent framework for model formulation. Specifically, we develop HybridRAG by combining KeywordRAG, VectorRAG, and GraphRAG, empowering LLM agents to efficiently retrieve structural information from expert databases and generate more accurate optimization problems compared with traditional RAG-based LLM agents. After customizing carbon emission optimization problems for multi-UAV-assisted MEC networks, we propose a Double Regularization Diffusion-enhanced Soft Actor-Critic (R\\textsuperscript{2}DSAC) algorithm to solve the formulated multi-objective optimization problem. The R\\textsuperscript{2}DSAC algorithm incorporates diffusion entropy regularization and action entropy regularization to improve the performance of the diffusion policy. Furthermore, we dynamically mask unimportant neurons in the actor network to reduce the carbon emissions associated with model training. Simulation results demonstrate the effectiveness and reliability of the proposed HybridRAG-based LLM agent framework and the R\\textsuperscript{2}DSAC algorithm.",
+    "authors": [
+      "Jinbo Wen",
+      "Cheng Su",
+      "Jiawen Kang",
+      "Jiangtian Nie",
+      "Yang Zhang",
+      "Jianhang Tang",
+      "Dusit Niyato",
+      "Chau Yuen"
+    ],
+    "published": "2025-06-19T01:11:35+00:00",
+    "updated": "2025-06-19T01:11:35+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2506.15947v1",
+    "entry_url": "http://arxiv.org/abs/2506.15947v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2506.08462v1",
+    "title": "Hybrid Reasoning for Perception, Explanation, and Autonomous Action in Manufacturing",
+    "summary": "Industrial processes must be robust and adaptable, as environments and tasks are often unpredictable, while operational errors remain costly and difficult to detect. AI-based control systems offer a path forward, yet typically depend on supervised learning with extensive labelled datasets, which limits their ability to generalize across variable and data-scarce industrial settings. Foundation models could enable broader reasoning and knowledge integration, but rarely deliver the quantitative precision demanded by engineering applications. Here, we introduceControl and Interpretation of Production via Hybrid Expertise and Reasoning (CIPHER): a vision-language-action (VLA) model framework aiming to replicate human-like reasoning for industrial control, instantiated in a commercial-grade 3D printer. It integrates a process expert, a regression model enabling quantitative characterization of system states required for engineering tasks. CIPHER also incorporates retrieval-augmented generation to access external expert knowledge and support physics-informed, chain-of-thought reasoning. This hybrid architecture exhibits strong generalization to out-of-distribution tasks. It interprets visual or textual inputs from process monitoring, explains its decisions, and autonomously generates precise machine instructions, without requiring explicit annotations. CIPHER thus lays the foundations for autonomous systems that act with precision, reason with context, and communicate decisions transparently, supporting safe and trusted deployment in industrial settings.",
+    "authors": [
+      "Christos Margadji",
+      "Sebastian W. Pattinson"
+    ],
+    "published": "2025-06-10T05:37:33+00:00",
+    "updated": "2025-06-10T05:37:33+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.RO",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2506.08462v1",
+    "entry_url": "http://arxiv.org/abs/2506.08462v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2505.09339v1",
+    "title": "RAG-Enabled Intent Reasoning for Application-Network Interaction",
+    "summary": "Intent-based network (IBN) is a promising solution to automate network operation and management. IBN aims to offer human-tailored network interaction, allowing the network to communicate in a way that aligns with the network users' language, rather than requiring the network users to understand the technical language of the network/devices. Nowadays, different applications interact with the network, each with its own specialized needs and domain language. Creating semantic languages (i.e., ontology-based languages) and associating them with each application to facilitate intent translation lacks technical expertise and is neither practical nor scalable. To tackle the aforementioned problem, we propose a context-aware AI framework that utilizes machine reasoning (MR), retrieval augmented generation (RAG), and generative AI technologies to interpret intents from different applications and generate structured network intents. The proposed framework allows for generalized/domain-specific intent expression and overcomes the drawbacks of large language models (LLMs) and vanilla-RAG framework. The experimental results show that our proposed intent-RAG framework outperforms the LLM and vanilla-RAG framework in intent translation.",
+    "authors": [
+      "Salwa Mostafa",
+      "Mohamed K. Abdel-Aziz",
+      "Mohammed S. Elbamby",
+      "Mehdi Bennis"
+    ],
+    "published": "2025-05-14T12:34:58+00:00",
+    "updated": "2025-05-14T12:34:58+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.09339v1",
+    "entry_url": "http://arxiv.org/abs/2505.09339v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2505.06296v1",
+    "title": "Q-Heart: ECG Question Answering via Knowledge-Informed Multimodal LLMs",
+    "summary": "Electrocardiography (ECG) offers critical cardiovascular insights, such as identifying arrhythmias and myocardial ischemia, but enabling automated systems to answer complex clinical questions directly from ECG signals (ECG-QA) remains a significant challenge. Current approaches often lack robust multimodal reasoning capabilities or rely on generic architectures ill-suited for the nuances of physiological signals. We introduce Q-Heart, a novel multimodal framework designed to bridge this gap. Q-Heart leverages a powerful, adapted ECG encoder and integrates its representations with textual information via a specialized ECG-aware transformer-based mapping layer. Furthermore, Q-Heart leverages dynamic prompting and retrieval of relevant historical clinical reports to guide tuning the language model toward knowledge-aware ECG reasoning. Extensive evaluations on the benchmark ECG-QA dataset show Q-Heart achieves state-of-the-art performance, outperforming existing methods by a 4% improvement in exact match accuracy. Our work demonstrates the effectiveness of combining domain-specific architectural adaptations with knowledge-augmented LLM instruction tuning for complex physiological ECG analysis, paving the way for more capable and potentially interpretable clinical patient care systems.",
+    "authors": [
+      "Hung Manh Pham",
+      "Jialu Tang",
+      "Aaqib Saeed",
+      "Dong Ma"
+    ],
+    "published": "2025-05-07T16:22:49+00:00",
+    "updated": "2025-05-07T16:22:49+00:00",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.06296v1",
+    "entry_url": "http://arxiv.org/abs/2505.06296v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2505.04068v1",
+    "title": "Shadow Wireless Intelligence: Large Language Model-Driven Reasoning in Covert Communications",
+    "summary": "Covert Communications (CC) can secure sensitive transmissions in industrial, military, and mission-critical applications within 6G wireless networks. However, traditional optimization methods based on Artificial Noise (AN), power control, and channel manipulation might not adapt to dynamic and adversarial environments due to the high dimensionality, nonlinearity, and stringent real-time covertness requirements. To bridge this gap, we introduce Shadow Wireless Intelligence (SWI), which integrates the reasoning capabilities of Large Language Models (LLMs) with retrieval-augmented generation to enable intelligent decision-making in covert wireless systems. Specifically, we utilize DeepSeek-R1, a mixture-of-experts-based LLM with RL-enhanced reasoning, combined with real-time retrieval of domain-specific knowledge to improve context accuracy and mitigate hallucinations. Our approach develops a structured CC knowledge base, supports context-aware retrieval, and performs semantic optimization, allowing LLMs to generate and adapt CC strategies in real time. In a case study on optimizing AN power in a full-duplex CC scenario, DeepSeek-R1 achieves 85% symbolic derivation accuracy and 94% correctness in the generation of simulation code, outperforming baseline models. These results validate SWI as a robust, interpretable, and adaptive foundation for LLM-driven intelligent covert wireless systems in 6G networks.",
+    "authors": [
+      "Yuanai Xie",
+      "Zhaozhi Liu",
+      "Xiao Zhang",
+      "Shihua Zhang",
+      "Rui Hou",
+      "Minrui Xu",
+      "Ruichen Zhang",
+      "Dusit Niyato"
+    ],
+    "published": "2025-05-07T02:11:43+00:00",
+    "updated": "2025-05-07T02:11:43+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.04068v1",
+    "entry_url": "http://arxiv.org/abs/2505.04068v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2505.03556v1",
+    "title": "A Comprehensive Survey of Large AI Models for Future Communications: Foundations, Applications and Challenges",
+    "summary": "The 6G wireless communications aim to establish an intelligent world of ubiquitous connectivity, providing an unprecedented communication experience. Large artificial intelligence models (LAMs) are characterized by significantly larger scales (e.g., billions or trillions of parameters) compared to typical artificial intelligence (AI) models. LAMs exhibit outstanding cognitive abilities, including strong generalization capabilities for fine-tuning to downstream tasks, and emergent capabilities to handle tasks unseen during training. Therefore, LAMs efficiently provide AI services for diverse communication applications, making them crucial tools for addressing complex challenges in future wireless communication systems. This study provides a comprehensive review of the foundations, applications, and challenges of LAMs in communication. First, we introduce the current state of AI-based communication systems, emphasizing the motivation behind integrating LAMs into communications and summarizing the key contributions. We then present an overview of the essential concepts of LAMs in communication. This includes an introduction to the main architectures of LAMs, such as transformer, diffusion models, and mamba. We also explore the classification of LAMs, including large language models (LLMs), large vision models (LVMs), large multimodal models (LMMs), and world models, and examine their potential applications in communication. Additionally, we cover the training methods and evaluation techniques for LAMs in communication systems. Lastly, we introduce optimization strategies such as chain of thought (CoT), retrieval augmented generation (RAG), and agentic systems. Following this, we discuss the research advancements of LAMs across various communication scenarios. Finally, we analyze the challenges in the current research and provide insights into potential future research directions.",
+    "authors": [
+      "Feibo Jiang",
+      "Cunhua Pan",
+      "Li Dong",
+      "Kezhi Wang",
+      "Merouane Debbah",
+      "Dusit Niyato",
+      "Zhu Han"
+    ],
+    "published": "2025-05-06T14:09:29+00:00",
+    "updated": "2025-05-06T14:09:29+00:00",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.03556v1",
+    "entry_url": "http://arxiv.org/abs/2505.03556v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2505.01841v1",
+    "title": "Harnessing the Power of LLMs, Informers and Decision Transformers for Intent-driven RAN Management in 6G",
+    "summary": "Intent-driven network management is critical for managing the complexity of 5G and 6G networks. It enables adaptive, on-demand management of the network based on the objectives of the network operators. In this paper, we propose an innovative three-step framework for intent-driven network management based on Generative AI (GenAI) algorithms. First, we fine-tune a Large Language Model (LLM) on a custom dataset using a Quantized Low-Rank Adapter (QLoRA) to enable memory-efficient intent processing within limited computational resources. A Retrieval Augmented Generation (RAG) module is included to support dynamic decision-making. Second, we utilize a transformer architecture for time series forecasting to predict key parameters, such as power consumption, traffic load, and packet drop rate, to facilitate intent validation proactively. Lastly, we introduce a Hierarchical Decision Transformer with Goal Awareness (HDTGA) to optimize the selection and orchestration of network applications and hence, optimize the network. Our intent guidance and processing approach improves BERTScore by 6% and the semantic similarity score by 9% compared to the base LLM model. Again, the proposed predictive intent validation approach can successfully rule out the performance-degrading intents with an average of 88% accuracy. Finally, compared to the baselines, the proposed HDTGA algorithm increases throughput at least by 19.3%, reduces delay by 48.5%, and boosts energy efficiency by 54.9%.",
+    "authors": [
+      "Md Arafat Habib",
+      "Pedro Enrique Iturria Rivera",
+      "Yigit Ozcan",
+      "Medhat Elsayed",
+      "Majid Bavand",
+      "Raimundas Gaigalas",
+      "Melike Erol-Kantarci"
+    ],
+    "published": "2025-05-03T15:11:28+00:00",
+    "updated": "2025-05-03T15:11:28+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.01841v1",
+    "entry_url": "http://arxiv.org/abs/2505.01841v1",
+    "comment": "Currently under review",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2504.20653v2",
+    "title": "ComplexVCoder: An LLM-Driven Framework for Systematic Generation of Complex Verilog Code",
+    "summary": "Recent advances have demonstrated the promising capabilities of large language models (LLMs) in generating register-transfer level (RTL) code, such as Verilog. However, existing LLM-based frameworks still face significant challenges in accurately handling the complexity of real-world RTL designs, particularly those that are large-scale and involve multi-level module instantiations. To address this issue, we present ComplexVCoder, an open-source LLM-driven framework that enhances both the generation quality and efficiency of complex Verilog code. Specifically, we introduce a two-stage generation mechanism, which leverages an intermediate representation to enable a more accurate and structured transition from natural language descriptions to intricate Verilog designs. In addition, we introduce a rule-based alignment method and a domain-specific retrieval-augmented generation (RAG) to further improve the correctness of the synthesized code by incorporating relevant design knowledge during generation. To evaluate our approach, we construct a comprehensive dataset comprising 55 complex Verilog designs derived from real-world implementations. We also release an open-source benchmark suite for systematically assessing the quality of auto-generated RTL code together with the ComplexVCoder framework. Experimental results show that ComplexVCoder outperforms SOTA frameworks such as CodeV and RTLCoder by 14.6% and 22.2%, respectively, in terms of function correctness on complex Verilog benchmarks. Furthermore, ComplexVcoder achieves comparable generation performances in terms of functionality correctness using a lightweight 32B model (Qwen2.5), rivaling larger-scale models such as GPT-3.5 and DeepSeek-V3.",
+    "authors": [
+      "Jian Zuo",
+      "Junzhe Liu",
+      "Xianyong Wang",
+      "Yicheng Liu",
+      "Navya Goli",
+      "Tong Xu",
+      "Hao Zhang",
+      "Umamaheswara Rao Tida",
+      "Zhenge Jia",
+      "Mengying Zhao"
+    ],
+    "published": "2025-04-29T11:22:06+00:00",
+    "updated": "2025-09-06T05:59:43+00:00",
+    "primary_category": "cs.SE",
+    "categories": [
+      "cs.SE",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2504.20653v2",
+    "entry_url": "http://arxiv.org/abs/2504.20653v2",
+    "comment": "Withdrawn due to an error in the experimental setup that affected the results. A corrected version is in progress",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2504.13190v1",
+    "title": "Cellular-X: An LLM-empowered Cellular Agent for Efficient Base Station Operations",
+    "summary": "This paper introduces Cellular-X, an LLM-powered agent designed to automate cellular base station (BS) maintenance. Leveraging multimodal LLM and retrieval-augmented generation (RAG) techniques, Cellular-X significantly enhances field engineer efficiency by quickly interpreting user intents, retrieving relevant technical information, and configuring a BS through iterative self-correction. Key features of the demo include automatic customized BS setup, document-based query answering, and voice-controlled configuration reporting and revision. We implemented Cellular-X on a USRP X310 testbed for demonstration. Demo videos and implementation details are available at https://github.com/SeaBreezing/Cellular-X.",
+    "authors": [
+      "Liujianfu Wang",
+      "Xinyi Long",
+      "Yuyang Du",
+      "Xiaoyan Liu",
+      "Kexin Chen",
+      "Soung Chang Liew"
+    ],
+    "published": "2025-04-10T19:04:00+00:00",
+    "updated": "2025-04-10T19:04:00+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2504.13190v1",
+    "entry_url": "http://arxiv.org/abs/2504.13190v1",
+    "comment": "MobiSys ’25, June 23-27, 2025, Anaheim, CA, USA",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2503.22064v1",
+    "title": "Multi-Task Semantic Communications via Large Models",
+    "summary": "Artificial intelligence (AI) promises to revolutionize the design, optimization and management of next-generation communication systems. In this article, we explore the integration of large AI models (LAMs) into semantic communications (SemCom) by leveraging their multi-modal data processing and generation capabilities. Although LAMs bring unprecedented abilities to extract semantics from raw data, this integration entails multifaceted challenges including high resource demands, model complexity, and the need for adaptability across diverse modalities and tasks. To overcome these challenges, we propose a LAM-based multi-task SemCom (MTSC) architecture, which includes an adaptive model compression strategy and a federated split fine-tuning approach to facilitate the efficient deployment of LAM-based semantic models in resource-limited networks. Furthermore, a retrieval-augmented generation scheme is implemented to synthesize the most recent local and global knowledge bases to enhance the accuracy of semantic extraction and content generation, thereby improving the inference performance. Finally, simulation results demonstrate the efficacy of the proposed LAM-based MTSC architecture, highlighting the performance enhancements across various downstream tasks under varying channel conditions.",
+    "authors": [
+      "Wanli Ni",
+      "Zhijin Qin",
+      "Haofeng Sun",
+      "Xiaoming Tao",
+      "Zhu Han"
+    ],
+    "published": "2025-03-28T00:57:34+00:00",
+    "updated": "2025-03-28T00:57:34+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2503.22064v1",
+    "entry_url": "http://arxiv.org/abs/2503.22064v1",
+    "comment": "7 pages, 6 figures",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2503.13402v1",
+    "title": "Toward Generative 6G Simulation: An Experimental Multi-Agent LLM and ns-3 Integration",
+    "summary": "The move toward open Sixth-Generation (6G) networks necessitates a novel approach to full-stack simulation environments for evaluating complex technology developments before prototyping and real-world implementation. This paper introduces an innovative approach\\footnote{A lightweight, mock version of the code is available on GitHub at that combines a multi-agent framework with the Network Simulator 3 (ns-3) to automate and optimize the generation, debugging, execution, and analysis of complex 5G network scenarios. Our framework orchestrates a suite of specialized agents -- namely, the Simulation Generation Agent, Test Designer Agent, Test Executor Agent, and Result Interpretation Agent -- using advanced LangChain coordination. The Simulation Generation Agent employs a structured chain-of-thought (CoT) reasoning process, leveraging LLMs and retrieval-augmented generation (RAG) to translate natural language simulation specifications into precise ns-3 scripts. Concurrently, the Test Designer Agent generates comprehensive automated test suites by integrating knowledge retrieval techniques with dynamic test case synthesis. The Test Executor Agent dynamically deploys and runs simulations, managing dependencies and parsing detailed performance metrics. At the same time, the Result Interpretation Agent utilizes LLM-driven analysis to extract actionable insights from the simulation outputs. By integrating external resources such as library documentation and ns-3 testing frameworks, our experimental approach can enhance simulation accuracy and adaptability, reducing reliance on extensive programming expertise. A detailed case study using the ns-3 5G-LENA module validates the effectiveness of the proposed approach. The code generation process converges in an average of 1.8 iterations, has a syntax error rate of 17.0%, a mean response time of 7.3 seconds, and receives a human evaluation score of 7.5.",
+    "authors": [
+      "Farhad Rezazadeh",
+      "Amir Ashtari Gargari",
+      "Sandra Lagen",
+      "Houbing Song",
+      "Dusit Niyato",
+      "Lingjia Liu"
+    ],
+    "published": "2025-03-17T17:34:04+00:00",
+    "updated": "2025-03-17T17:34:04+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2503.13402v1",
+    "entry_url": "http://arxiv.org/abs/2503.13402v1",
+    "comment": "6 pages, 4 figures, 4 tables",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2503.07670v1",
+    "title": "Retrieval Augmented Generation with Multi-Modal LLM Framework for Wireless Environments",
+    "summary": "Future wireless networks aim to deliver high data rates and lower power consumption while ensuring seamless connectivity, necessitating robust optimization. Large language models (LLMs) have been deployed for generalized optimization scenarios. To take advantage of generative AI (GAI) models, we propose retrieval augmented generation (RAG) for multi-sensor wireless environment perception. Utilizing domain-specific prompt engineering, we apply RAG to efficiently harness multimodal data inputs from sensors in a wireless environment. Key pre-processing pipelines including image-to-text conversion, object detection, and distance calculations for multimodal RAG input from multi-sensor data are proposed to obtain a unified vector database crucial for optimizing LLMs in global wireless tasks. Our evaluation, conducted with OpenAI's GPT and Google's Gemini models, demonstrates an 8%, 8%, 10%, 7%, and 12% improvement in relevancy, faithfulness, completeness, similarity, and accuracy, respectively, compared to conventional LLM-based designs. Furthermore, our RAG-based LLM framework with vectorized databases is computationally efficient, providing real-time convergence under latency constraints.",
+    "authors": [
+      "Muhammad Ahmed Mohsin",
+      "Ahsan Bilal",
+      "Sagnik Bhattacharya",
+      "John M. Cioffi"
+    ],
+    "published": "2025-03-09T07:11:48+00:00",
+    "updated": "2025-03-09T07:11:48+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "eess.IV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2503.07670v1",
+    "entry_url": "http://arxiv.org/abs/2503.07670v1",
+    "comment": "Accepted @ ICC 2025",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2503.05200v2",
+    "title": "ORANSight-2.0: Foundational LLMs for O-RAN",
+    "summary": "Despite the transformative impact of Large Language Models (LLMs) across critical domains such as healthcare, customer service, and business marketing, their integration into Open Radio Access Networks (O-RAN) remains limited. This gap is primarily due to the absence of domain-specific foundational models, with existing solutions often relying on general-purpose LLMs that fail to address the unique challenges and technical intricacies of O-RAN. To bridge this gap, we introduce ORANSight-2.0 (O-RAN Insights), a pioneering initiative to develop specialized foundational LLMs tailored for O-RAN. Built on 18 models spanning five open-source LLM frameworks -- Mistral, Qwen, Llama, Phi, and Gemma -- ORANSight-2.0 fine-tunes models ranging from 1B to 70B parameters, significantly reducing reliance on proprietary, closed-source models while enhancing performance in O-RAN-specific tasks. At the core of ORANSight-2.0 is RANSTRUCT, a novel Retrieval-Augmented Generation (RAG)-based instruction-tuning framework that employs two LLM agents -- a Mistral-based Question Generator and a Qwen-based Answer Generator -- to create high-quality instruction-tuning datasets. The generated dataset is then used to fine-tune the 18 pre-trained open-source LLMs via QLoRA. To evaluate ORANSight-2.0, we introduce srsRANBench, a novel benchmark designed for code generation and codebase understanding in the context of srsRAN, a widely used 5G O-RAN stack.",
+    "authors": [
+      "Pranshav Gajjar",
+      "Vijay K. Shah"
+    ],
+    "published": "2025-03-07T07:44:31+00:00",
+    "updated": "2025-07-22T20:40:41+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2503.05200v2",
+    "entry_url": "http://arxiv.org/abs/2503.05200v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2503.00211v2",
+    "title": "SafeAuto: Knowledge-Enhanced Safe Autonomous Driving with Multimodal Foundation Models",
+    "summary": "Traditional autonomous driving systems often struggle to connect high-level reasoning with low-level control, leading to suboptimal and sometimes unsafe behaviors. Recent advances in multimodal large language models (MLLMs), which process both visual and textual data, offer an opportunity to unify perception and reasoning. However, effectively embedding precise safety knowledge into MLLMs for autonomous driving remains a significant challenge. To address this, we propose SafeAuto, a framework that enhances MLLM-based autonomous driving by incorporating both unstructured and structured knowledge. First, we introduce a Position-Dependent Cross-Entropy (PDCE) loss to improve low-level control signal predictions when values are represented as text. Second, to explicitly integrate safety knowledge, we develop a reasoning component that translates traffic rules into first-order logic (e.g., \"red light $\\implies$ stop\") and embeds them into a probabilistic graphical model (e.g., Markov Logic Network) to verify predicted actions using recognized environmental attributes. Additionally, our Multimodal Retrieval-Augmented Generation (RAG) model leverages video, control signals, and environmental attributes to learn from past driving experiences. Integrating PDCE, MLN, and Multimodal RAG, SafeAuto outperforms existing baselines across multiple datasets, enabling more accurate, reliable, and safer autonomous driving. The code is available at https://github.com/AI-secure/SafeAuto.",
+    "authors": [
+      "Jiawei Zhang",
+      "Xuan Yang",
+      "Taiqi Wang",
+      "Yu Yao",
+      "Aleksandr Petiushko",
+      "Bo Li"
+    ],
+    "published": "2025-02-28T21:53:47+00:00",
+    "updated": "2025-06-06T10:09:08+00:00",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2503.00211v2",
+    "entry_url": "http://arxiv.org/abs/2503.00211v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2502.18763v1",
+    "title": "CommGPT: A Graph and Retrieval-Augmented Multimodal Communication Foundation Model",
+    "summary": "Large Language Models (LLMs) possess human-level cognitive and decision-making capabilities, making them a key technology for 6G. However, applying LLMs to the communication domain faces three major challenges: 1) Inadequate communication data; 2) Restricted input modalities; and 3) Difficulty in knowledge retrieval. To overcome these issues, we propose CommGPT, a multimodal foundation model designed specifically for communications. First, we create high-quality pretraining and fine-tuning datasets tailored in communication, enabling the LLM to engage in further pretraining and fine-tuning with communication concepts and knowledge. Then, we design a multimodal encoder to understand and process information from various input modalities. Next, we construct a Graph and Retrieval-Augmented Generation (GRG) framework, efficiently coupling Knowledge Graph (KG) with Retrieval-Augmented Generation (RAG) for multi-scale learning. Finally, we demonstrate the feasibility and effectiveness of the CommGPT through experimental validation.",
+    "authors": [
+      "Feibo Jiang",
+      "Wanyun Zhu",
+      "Li Dong",
+      "Kezhi Wang",
+      "Kun Yang",
+      "Cunhua Pan",
+      "Octavia A. Dobre"
+    ],
+    "published": "2025-02-26T02:44:21+00:00",
+    "updated": "2025-02-26T02:44:21+00:00",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2502.18763v1",
+    "entry_url": "http://arxiv.org/abs/2502.18763v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2502.16198v1",
+    "title": "An Autonomous Network Orchestration Framework Integrating Large Language Models with Continual Reinforcement Learning",
+    "summary": "6G networks aim to achieve global coverage, massive connectivity, and ultra-stringent requirements. Space-Air-Ground Integrated Networks (SAGINs) and Semantic Communication (SemCom) are essential for realizing these goals, yet they introduce considerable complexity in resource orchestration. Drawing inspiration from research in robotics, a viable solution to manage this complexity is the application of Large Language Models (LLMs). Although the use of LLMs in network orchestration has recently gained attention, existing solutions have not sufficiently addressed LLM hallucinations or their adaptation to network dynamics. To address this gap, this paper proposes a framework called Autonomous Reinforcement Coordination (ARC) for a SemCom-enabled SAGIN. This framework employs an LLM-based Retrieval-Augmented Generator (RAG) monitors services, users, and resources and processes the collected data, while a Hierarchical Action Planner (HAP) orchestrates resources. ARC decomposes orchestration into two tiers, utilizing LLMs for high-level planning and Reinforcement Learning (RL) agents for low-level decision-making, in alignment with the Mixture of Experts (MoE) concept. The LLMs utilize Chain-of-Thought (CoT) reasoning for few-shot learning, empowered by contrastive learning, while the RL agents employ replay buffer management for continual learning, thereby achieving efficiency, accuracy, and adaptability. Simulations are provided to demonstrate the effectiveness of ARC, along with a comprehensive discussion on potential future research directions to enhance and upgrade ARC.",
+    "authors": [
+      "Masoud Shokrnezhad",
+      "Tarik Taleb"
+    ],
+    "published": "2025-02-22T11:53:34+00:00",
+    "updated": "2025-02-22T11:53:34+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.ET",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2502.16198v1",
+    "entry_url": "http://arxiv.org/abs/2502.16198v1",
+    "comment": "IEEE Communications Magazine",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2501.04695v1",
+    "title": "Re-ranking the Context for Multimodal Retrieval Augmented Generation",
+    "summary": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating external knowledge to generate a response within a context with improved accuracy and reduced hallucinations. However, multi-modal RAG systems face unique challenges: (i) the retrieval process may select irrelevant entries to user query (e.g., images, documents), and (ii) vision-language models or multi-modal language models like GPT-4o may hallucinate when processing these entries to generate RAG output. In this paper, we aim to address the first challenge, i.e, improving the selection of relevant context from the knowledge-base in retrieval phase of the multi-modal RAG. Specifically, we leverage the relevancy score (RS) measure designed in our previous work for evaluating the RAG performance to select more relevant entries in retrieval process. The retrieval based on embeddings, say CLIP-based embedding, and cosine similarity usually perform poorly particularly for multi-modal data. We show that by using a more advanced relevancy measure, one can enhance the retrieval process by selecting more relevant pieces from the knowledge-base and eliminate the irrelevant pieces from the context by adaptively selecting up-to-$k$ entries instead of fixed number of entries. Our evaluation using COCO dataset demonstrates significant enhancement in selecting relevant context and accuracy of the generated response.",
+    "authors": [
+      "Matin Mortaheb",
+      "Mohammad A. Amir Khojastepour",
+      "Srimat T. Chakradhar",
+      "Sennur Ulukus"
+    ],
+    "published": "2025-01-08T18:58:22+00:00",
+    "updated": "2025-01-08T18:58:22+00:00",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.IR",
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2501.04695v1",
+    "entry_url": "http://arxiv.org/abs/2501.04695v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2412.20820v1",
+    "title": "Retrieval-Augmented Generation for Mobile Edge Computing via Large Language Model",
+    "summary": "The rapid evolution of mobile edge computing (MEC) has introduced significant challenges in optimizing resource allocation in highly dynamic wireless communication systems, in which task offloading decisions should be made in real-time. However, existing resource allocation strategies cannot well adapt to the dynamic and heterogeneous characteristics of MEC systems, since they are short of scalability, context-awareness, and interpretability. To address these issues, this paper proposes a novel retrieval-augmented generation (RAG) method to improve the performance of MEC systems. Specifically, a latency minimization problem is first proposed to jointly optimize the data offloading ratio, transmit power allocation, and computing resource allocation. Then, an LLM-enabled information-retrieval mechanism is proposed to solve the problem efficiently. Extensive experiments across multi-user, multi-task, and highly dynamic offloading scenarios show that the proposed method consistently reduces latency compared to several DL-based approaches, achieving 57% improvement under varying user computing ability, 86% with different servers, 30% under distinct transmit powers, and 42% for varying data volumes. These results show the effectiveness of LLM-driven solutions to solve the resource allocation problems in MEC systems.",
+    "authors": [
+      "Runtao Ren",
+      "Yinyu Wu",
+      "Xuhui Zhang",
+      "Jinke Ren",
+      "Yanyan Shen",
+      "Shuqiang Wang",
+      "Kim-Fung Tsang"
+    ],
+    "published": "2024-12-30T09:30:36+00:00",
+    "updated": "2024-12-30T09:30:36+00:00",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP",
+      "cs.ET"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2412.20820v1",
+    "entry_url": "http://arxiv.org/abs/2412.20820v1",
+    "comment": "This manuscript has been submitted to IEEE",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2412.19494v1",
+    "title": "Retrieval-augmented Generation for GenAI-enabled Semantic Communications",
+    "summary": "Semantic communication (SemCom) is an emerging paradigm aiming at transmitting only task-relevant semantic information to the receiver, which can significantly improve communication efficiency. Recent advancements in generative artificial intelligence (GenAI) have empowered GenAI-enabled SemCom (GenSemCom) to further expand its potential in various applications. However, current GenSemCom systems still face challenges such as semantic inconsistency, limited adaptability to diverse tasks and dynamic environments, and the inability to leverage insights from past transmission. Motivated by the success of retrieval-augmented generation (RAG) in the domain of GenAI, this paper explores the integration of RAG in GenSemCom systems. Specifically, we first provide a comprehensive review of existing GenSemCom systems and the fundamentals of RAG techniques. We then discuss how RAG can be integrated into GenSemCom. Following this, we conduct a case study on semantic image transmission using an RAG-enabled diffusion-based SemCom system, demonstrating the effectiveness of the proposed integration. Finally, we outline future directions for advancing RAG-enabled GenSemCom systems.",
+    "authors": [
+      "Shunpu Tang",
+      "Ruichen Zhang",
+      "Yuxuan Yan",
+      "Qianqian Yang",
+      "Dusit Niyato",
+      "Xianbin Wang",
+      "Shiwen Mao"
+    ],
+    "published": "2024-12-27T07:30:01+00:00",
+    "updated": "2024-12-27T07:30:01+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.IT",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2412.19494v1",
+    "entry_url": "http://arxiv.org/abs/2412.19494v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2412.07189v1",
+    "title": "When Graph Meets Retrieval Augmented Generation for Wireless Networks: A Tutorial and Case Study",
+    "summary": "The rapid development of next-generation networking technologies underscores their transformative role in revolutionizing modern communication systems, enabling faster, more reliable, and highly interconnected solutions. However, such development has also brought challenges to network optimizations. Thanks to the emergence of Large Language Models (LLMs) in recent years, tools including Retrieval Augmented Generation (RAG) have been developed and applied in various fields including networking, and have shown their effectiveness. Taking one step further, the integration of knowledge graphs into RAG frameworks further enhanced the performance of RAG in networking applications such as Intent-Driven Networks (IDNs) and spectrum knowledge maps by providing more contextually relevant responses through more accurate retrieval of related network information. This paper introduces the RAG framework that integrates knowledge graphs in its database and explores such framework's application in networking. We begin by exploring RAG's applications in networking and the limitations of conventional RAG and present the advantages that knowledge graphs' structured knowledge representation brings to the retrieval and generation processes. Next, we propose a detailed GraphRAG-based framework for networking, including a step-by-step tutorial on its construction. Our evaluation through a case study on channel gain prediction demonstrates GraphRAG's enhanced capability in generating accurate, contextually rich responses, surpassing traditional RAG models. Finally, we discuss key future directions for applying knowledge-graphs-empowered RAG frameworks in networking, including robust updates, mitigation of hallucination, and enhanced security measures for networking applications.",
+    "authors": [
+      "Yang Xiong",
+      "Ruichen Zhang",
+      "Yinqiu Liu",
+      "Dusit Niyato",
+      "Zehui Xiong",
+      "Ying-Chang Liang",
+      "Shiwen Mao"
+    ],
+    "published": "2024-12-10T04:55:57+00:00",
+    "updated": "2024-12-10T04:55:57+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2412.07189v1",
+    "entry_url": "http://arxiv.org/abs/2412.07189v1",
+    "comment": "9 pages, 4 figures",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2411.16707v3",
+    "title": "Enhancing LLMs for Power System Simulations: A Feedback-driven Multi-agent Framework",
+    "summary": "The integration of experimental technologies with large language models (LLMs) is transforming scientific research. It positions AI as a versatile research assistant rather than a mere problem-solving tool. In the field of power systems, however, managing simulations -- one of the essential experimental technologies -- remains a challenge for LLMs due to their limited domain-specific knowledge, restricted reasoning capabilities, and imprecise handling of simulation parameters. To address these limitations, this paper proposes a feedback-driven, multi-agent framework. It incorporates three proposed modules: an enhanced retrieval-augmented generation (RAG) module, an improved reasoning module, and a dynamic environmental acting module with an error-feedback mechanism. Validated on 69 diverse tasks from Daline and MATPOWER, this framework achieves success rates of 93.13% and 96.85%, respectively. It significantly outperforms ChatGPT 4o, o1-preview, and the fine-tuned GPT-4o, which all achieved a success rate lower than 30% on complex tasks. Additionally, the proposed framework also supports rapid, cost-effective task execution, completing each simulation in approximately 30 seconds at an average cost of 0.014 USD for tokens. Overall, this adaptable framework lays a foundation for developing intelligent LLM-based assistants for human researchers, facilitating power system research and beyond.",
+    "authors": [
+      "Mengshuo Jia",
+      "Zeyu Cui",
+      "Gabriela Hug"
+    ],
+    "published": "2024-11-21T19:01:07+00:00",
+    "updated": "2025-05-19T15:51:40+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.MA",
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2411.16707v3",
+    "entry_url": "http://arxiv.org/abs/2411.16707v3",
+    "comment": "16 pages",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2411.13560v1",
+    "title": "AMSnet-KG: A Netlist Dataset for LLM-based AMS Circuit Auto-Design Using Knowledge Graph RAG",
+    "summary": "High-performance analog and mixed-signal (AMS) circuits are mainly full-custom designed, which is time-consuming and labor-intensive. A significant portion of the effort is experience-driven, which makes the automation of AMS circuit design a formidable challenge. Large language models (LLMs) have emerged as powerful tools for Electronic Design Automation (EDA) applications, fostering advancements in the automatic design process for large-scale AMS circuits. However, the absence of high-quality datasets has led to issues such as model hallucination, which undermines the robustness of automatically generated circuit designs. To address this issue, this paper introduces AMSnet-KG, a dataset encompassing various AMS circuit schematics and netlists. We construct a knowledge graph with annotations on detailed functional and performance characteristics. Facilitated by AMSnet-KG, we propose an automated AMS circuit generation framework that utilizes the comprehensive knowledge embedded in LLMs. We first formulate a design strategy (e.g., circuit architecture using a number of circuit components) based on required specifications. Next, matched circuit components are retrieved and assembled into a complete topology, and transistor sizing is obtained through Bayesian optimization. Simulation results of the netlist are fed back to the LLM for further topology refinement, ensuring the circuit design specifications are met. We perform case studies of operational amplifier and comparator design to verify the automatic design flow from specifications to netlists with minimal human effort. The dataset used in this paper will be open-sourced upon publishing of this paper.",
+    "authors": [
+      "Yichen Shi",
+      "Zhuofu Tao",
+      "Yuhao Gao",
+      "Tianjia Zhou",
+      "Cheng Chang",
+      "Yaxing Wang",
+      "Bingyu Chen",
+      "Genhao Zhang",
+      "Alvin Liu",
+      "Zhiping Yu",
+      "Ting-Jung Lin",
+      "Lei He"
+    ],
+    "published": "2024-11-07T02:49:53+00:00",
+    "updated": "2024-11-07T02:49:53+00:00",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.AR",
+      "cs.ET",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2411.13560v1",
+    "entry_url": "http://arxiv.org/abs/2411.13560v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2411.02617v1",
+    "title": "TeleOracle: Fine-Tuned Retrieval-Augmented Generation with Long-Context Support for Network",
+    "summary": "The telecommunications industry's rapid evolution demands intelligent systems capable of managing complex networks and adapting to emerging technologies. While large language models (LLMs) show promise in addressing these challenges, their deployment in telecom environments faces significant constraints due to edge device limitations and inconsistent documentation. To bridge this gap, we present TeleOracle, a telecom-specialized retrieval-augmented generation (RAG) system built on the Phi-2 small language model (SLM). To improve context retrieval, TeleOracle employs a two-stage retriever that incorporates semantic chunking and hybrid keyword and semantic search. Additionally, we expand the context window during inference to enhance the model's performance on open-ended queries. We also employ low-rank adaption for efficient fine-tuning. A thorough analysis of the model's performance indicates that our RAG framework is effective in aligning Phi-2 to the telecom domain in a downstream question and answer (QnA) task, achieving a 30% improvement in accuracy over the base Phi-2 model, reaching an overall accuracy of 81.20%. Notably, we show that our model not only performs on par with the much larger LLMs but also achieves a higher faithfulness score, indicating higher adherence to the retrieved context.",
+    "authors": [
+      "Nouf Alabbasi",
+      "Omar Erak",
+      "Omar Alhussein",
+      "Ismail Lotfi",
+      "Sami Muhaidat",
+      "Merouane Debbah"
+    ],
+    "published": "2024-11-04T21:12:08+00:00",
+    "updated": "2024-11-04T21:12:08+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2411.02617v1",
+    "entry_url": "http://arxiv.org/abs/2411.02617v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2410.18364v1",
+    "title": "Position-Aided Semantic Communication for Efficient Image Transmission: Design, Implementation, and Experimental Results",
+    "summary": "Semantic communication, augmented by knowledge bases (KBs), offers substantial reductions in transmission overhead and resilience to errors. However, existing methods predominantly rely on end-to-end training to construct KBs, often failing to fully capitalize on the rich information available at communication devices. Motivated by the growing convergence of sensing and communication, we introduce a novel Position-Aided Semantic Communication (PASC) framework, which integrates localization into semantic transmission. This framework is particularly designed for position-based image communication, such as real-time uploading of outdoor camera-view images. By utilizing the position, the framework retrieves corresponding maps, and then an advanced foundation model (FM)-driven view generator is employed to synthesize images closely resembling the target images. The PASC framework further leverages the FM to fuse the synthesized image with deviations from the real one, enhancing semantic reconstruction. Notably, the framework is highly flexible, capable of adapting to dynamic content and fluctuating channel conditions through a novel FM-based parameter optimization strategy. Additionally, the challenges of real-time deployment are addressed, with the development of a hardware testbed to validate the framework. Simulations and real-world tests demonstrate that the proposed PASC approach not only significantly boosts transmission efficiency, but also remains robust in diverse and evolving transmission scenarios.",
+    "authors": [
+      "Peiwen Jiang",
+      "Chao-Kai Wen",
+      "Shi Jin",
+      "Jun Zhang"
+    ],
+    "published": "2024-10-24T02:04:28+00:00",
+    "updated": "2024-10-24T02:04:28+00:00",
+    "primary_category": "eess.IV",
+    "categories": [
+      "eess.IV",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2410.18364v1",
+    "entry_url": "http://arxiv.org/abs/2410.18364v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2410.19790v1",
+    "title": "Telco-DPR: A Hybrid Dataset for Evaluating Retrieval Models of 3GPP Technical Specifications",
+    "summary": "This paper proposes a Question-Answering (QA) system for the telecom domain using 3rd Generation Partnership Project (3GPP) technical documents. Alongside, a hybrid dataset, Telco-DPR, which consists of a curated 3GPP corpus in a hybrid format, combining text and tables, is presented. Additionally, the dataset includes a set of synthetic question/answer pairs designed to evaluate the retrieval performance of QA systems on this type of data. The retrieval models, including the sparse model, Best Matching 25 (BM25), as well as dense models, such as Dense Passage Retriever (DPR) and Dense Hierarchical Retrieval (DHR), are evaluated and compared using top-K accuracy and Mean Reciprocal Rank (MRR). The results show that DHR, a retriever model utilising hierarchical passage selection through fine-tuning at both the document and passage levels, outperforms traditional methods in retrieving relevant technical information, achieving a Top-10 accuracy of 86.2%. Additionally, the Retriever-Augmented Generation (RAG) technique, used in the proposed QA system, is evaluated to demonstrate the benefits of using the hybrid dataset and the DHR. The proposed QA system, using the developed RAG model and the Generative Pretrained Transformer (GPT)-4, achieves a 14% improvement in answer accuracy, when compared to a previous benchmark on the same dataset.",
+    "authors": [
+      "Thaina Saraiva",
+      "Marco Sousa",
+      "Pedro Vieira",
+      "António Rodrigues"
+    ],
+    "published": "2024-10-15T16:37:18+00:00",
+    "updated": "2024-10-15T16:37:18+00:00",
+    "primary_category": "cs.IR",
+    "categories": [
+      "cs.IR",
+      "cs.CL",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2410.19790v1",
+    "entry_url": "http://arxiv.org/abs/2410.19790v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2410.18104v1",
+    "title": "ENWAR: A RAG-empowered Multi-Modal LLM Framework for Wireless Environment Perception",
+    "summary": "Large language models (LLMs) hold significant promise in advancing network management and orchestration in 6G and beyond networks. However, existing LLMs are limited in domain-specific knowledge and their ability to handle multi-modal sensory data, which is critical for real-time situational awareness in dynamic wireless environments. This paper addresses this gap by introducing ENWAR, an ENvironment-aWARe retrieval augmented generation-empowered multi-modal LLM framework. ENWAR seamlessly integrates multi-modal sensory inputs to perceive, interpret, and cognitively process complex wireless environments to provide human-interpretable situational awareness. ENWAR is evaluated on the GPS, LiDAR, and camera modality combinations of DeepSense6G dataset with state-of-the-art LLMs such as Mistral-7b/8x7b and LLaMa3.1-8/70/405b. Compared to general and often superficial environmental descriptions of these vanilla LLMs, ENWAR delivers richer spatial analysis, accurately identifies positions, analyzes obstacles, and assesses line-of-sight between vehicles. Results show that ENWAR achieves key performance indicators of up to 70% relevancy, 55% context recall, 80% correctness, and 86% faithfulness, demonstrating its efficacy in multi-modal perception and interpretation.",
+    "authors": [
+      "Ahmad M. Nazar",
+      "Abdulkadir Celik",
+      "Mohamed Y. Selim",
+      "Asmaa Abdallah",
+      "Daji Qiao",
+      "Ahmed M. Eltawil"
+    ],
+    "published": "2024-10-08T16:26:18+00:00",
+    "updated": "2024-10-08T16:26:18+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2410.18104v1",
+    "entry_url": "http://arxiv.org/abs/2410.18104v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2409.09343v1",
+    "title": "Generative AI in Data Center Networking: Fundamentals, Perspectives, and Case Study",
+    "summary": "Generative AI (GenAI), exemplified by Large Language Models (LLMs) such as OpenAI's ChatGPT, is revolutionizing various fields. Central to this transformation is Data Center Networking (DCN), which not only provides the computational power necessary for GenAI training and inference but also delivers GenAI-driven services to users. This article examines an interplay between GenAI and DCNs, highlighting their symbiotic relationship and mutual advancements. We begin by reviewing current challenges within DCNs and discuss how GenAI contributes to enhancing DCN capabilities through innovations, such as data augmentation, process automation, and domain transfer. We then focus on analyzing the distinctive characteristics of GenAI workloads on DCNs, gaining insights that catalyze the evolution of DCNs to more effectively support GenAI and LLMs. Moreover, to illustrate the seamless integration of GenAI with DCNs, we present a case study on full-lifecycle DCN digital twins. In this study, we employ LLMs equipped with Retrieval Augmented Generation (RAG) to formulate optimization problems for DCNs and adopt Diffusion-Deep Reinforcement Learning (DRL) for optimizing the RAG knowledge placement strategy. This approach not only demonstrates the application of advanced GenAI methods within DCNs but also positions the digital twin as a pivotal GenAI service operating on DCNs. We anticipate that this article can promote further research into enhancing the virtuous interaction between GenAI and DCNs.",
+    "authors": [
+      "Yinqiu Liu",
+      "Hongyang Du",
+      "Dusit Niyato",
+      "Jiawen Kang",
+      "Zehui Xiong",
+      "Yonggang Wen",
+      "Dong In Kim"
+    ],
+    "published": "2024-09-14T07:19:18+00:00",
+    "updated": "2024-09-14T07:19:18+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2409.09343v1",
+    "entry_url": "http://arxiv.org/abs/2409.09343v1",
+    "comment": "9 pages",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2408.11775v2",
+    "title": "Leveraging Fine-Tuned Retrieval-Augmented Generation with Long-Context Support: For 3GPP Standards",
+    "summary": "Recent studies show that large language models (LLMs) struggle with technical standards in telecommunications. We propose a fine-tuned retrieval-augmented generation (RAG) system based on the Phi-2 small language model (SLM) to serve as an oracle for communication networks. Our developed system leverages forward-looking semantic chunking to adaptively determine parsing breakpoints based on embedding similarity, enabling effective processing of diverse document formats. To handle the challenge of multiple similar contexts in technical standards, we employ a re-ranking algorithm to prioritize the most relevant retrieved chunks. Recognizing the limitations of Phi-2's small context window, we implement a recent technique, namely SelfExtend, to expand the context window during inference, which not only boosts the performance but also can accommodate a wider range of user queries and design requirements from customers to specialized technicians. For fine-tuning, we utilize the low-rank adaptation (LoRA) technique to enhance computational efficiency during training and enable effective fine-tuning on small datasets. Our comprehensive experiments demonstrate substantial improvements over existing question-answering approaches in the telecom domain, achieving performance that exceeds larger language models such as GPT-4 (which is about 880 times larger in size). This work presents a novel approach to leveraging SLMs for communication networks, offering a balance of efficiency and performance. This work can serve as a foundation towards agentic language models for networks.",
+    "authors": [
+      "Omar Erak",
+      "Nouf Alabbasi",
+      "Omar Alhussein",
+      "Ismail Lotfi",
+      "Amr Hussein",
+      "Sami Muhaidat",
+      "Merouane Debbah"
+    ],
+    "published": "2024-08-21T17:00:05+00:00",
+    "updated": "2025-01-16T10:20:03+00:00",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2408.11775v2",
+    "entry_url": "http://arxiv.org/abs/2408.11775v2",
+    "comment": "submitted to Proc. IEEE Globecom",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2408.09031v1",
+    "title": "A Primer on Generative AI for Telecom: From Theory to Practice",
+    "summary": "The rise of generative artificial intelligence (GenAI) is transforming the telecom industry. GenAI models, particularly large language models (LLMs), have emerged as powerful tools capable of driving innovation, improving efficiency, and delivering superior customer services in telecom. This paper provides an overview of GenAI for telecom from theory to practice. We review GenAI models and discuss their practical applications in telecom. Furthermore, we describe the key technology enablers and best practices for applying GenAI to telecom effectively. We highlight the importance of retrieval augmented generation (RAG) in connecting LLMs to telecom domain specific data sources to enhance the accuracy of the LLMs' responses. We present a real-world use case on RAG-based chatbot that can answer open radio access network (O-RAN) specific questions. The demonstration of the chatbot to the O-RAN Alliance has triggered immense interest in the industry. We have made the O-RAN RAG chatbot publicly accessible on GitHub.",
+    "authors": [
+      "Xingqin Lin",
+      "Lopamudra Kundu",
+      "Chris Dick",
+      "Maria Amparo Canaveras Galdon",
+      "Janaki Vamaraju",
+      "Swastika Dutta",
+      "Vinay Raman"
+    ],
+    "published": "2024-08-16T22:00:00+00:00",
+    "updated": "2024-08-16T22:00:00+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2408.09031v1",
+    "entry_url": "http://arxiv.org/abs/2408.09031v1",
+    "comment": "7 pages, 6 figures, submitted for possible publication",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2408.04835v1",
+    "title": "Next-Generation Wi-Fi Networks with Generative AI: Design and Insights",
+    "summary": "Generative artificial intelligence (GAI), known for its powerful capabilities in image and text processing, also holds significant promise for the design and performance enhancement of future wireless networks. In this article, we explore the transformative potential of GAI in next-generation Wi-Fi networks, exploiting its advanced capabilities to address key challenges and improve overall network performance. We begin by reviewing the development of major Wi-Fi generations and illustrating the challenges that future Wi-Fi networks may encounter. We then introduce typical GAI models and detail their potential capabilities in Wi-Fi network optimization, performance enhancement, and other applications. Furthermore, we present a case study wherein we propose a retrieval-augmented LLM (RA-LLM)-enabled Wi-Fi design framework that aids in problem formulation, which is subsequently solved using a generative diffusion model (GDM)-based deep reinforcement learning (DRL) framework to optimize various network parameters. Numerical results demonstrate the effectiveness of our proposed algorithm in high-density deployment scenarios. Finally, we provide some potential future research directions for GAI-assisted Wi-Fi networks.",
+    "authors": [
+      "Jingyu Wang",
+      "Xuming Fang",
+      "Dusit Niyato",
+      "Tie Liu"
+    ],
+    "published": "2024-08-09T03:12:53+00:00",
+    "updated": "2024-08-09T03:12:53+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2408.04835v1",
+    "entry_url": "http://arxiv.org/abs/2408.04835v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2408.04342v1",
+    "title": "Towards Explainable Network Intrusion Detection using Large Language Models",
+    "summary": "Large Language Models (LLMs) have revolutionised natural language processing tasks, particularly as chat agents. However, their applicability to threat detection problems remains unclear. This paper examines the feasibility of employing LLMs as a Network Intrusion Detection System (NIDS), despite their high computational requirements, primarily for the sake of explainability. Furthermore, considerable resources have been invested in developing LLMs, and they may offer utility for NIDS. Current state-of-the-art NIDS rely on artificial benchmarking datasets, resulting in skewed performance when applied to real-world networking environments. Therefore, we compare the GPT-4 and LLama3 models against traditional architectures and transformer-based models to assess their ability to detect malicious NetFlows without depending on artificially skewed datasets, but solely on their vast pre-trained acquired knowledge. Our results reveal that, although LLMs struggle with precise attack detection, they hold significant potential for a path towards explainable NIDS. Our preliminary exploration shows that LLMs are unfit for the detection of Malicious NetFlows. Most promisingly, however, these exhibit significant potential as complementary agents in NIDS, particularly in providing explanations and aiding in threat response when integrated with Retrieval Augmented Generation (RAG) and function calling capabilities.",
+    "authors": [
+      "Paul R. B. Houssel",
+      "Priyanka Singh",
+      "Siamak Layeghy",
+      "Marius Portmann"
+    ],
+    "published": "2024-08-08T09:59:30+00:00",
+    "updated": "2024-08-08T09:59:30+00:00",
+    "primary_category": "cs.CR",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2408.04342v1",
+    "entry_url": "http://arxiv.org/abs/2408.04342v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": "10.1109/BDCAT63179.2024.00021"
+  },
+  {
+    "arxiv_id": "2407.06245v2",
+    "title": "ORAN-Bench-13K: An Open Source Benchmark for Assessing LLMs in Open Radio Access Networks",
+    "summary": "Large Language Models (LLMs) can revolutionize how we deploy and operate Open Radio Access Networks (O-RAN) by enhancing network analytics, anomaly detection, and code generation and significantly increasing the efficiency and reliability of a plethora of O-RAN tasks. In this paper, we present ORAN-Bench-13K, the first comprehensive benchmark designed to evaluate the performance of Large Language Models (LLMs) within the context of O-RAN. Our benchmark consists of 13,952 meticulously curated multiple-choice questions generated from 116 O-RAN specification documents. We leverage a novel three-stage LLM framework, and the questions are categorized into three distinct difficulties to cover a wide spectrum of ORAN-related knowledge. We thoroughly evaluate the performance of several state-of-the-art LLMs, including Gemini, Chat-GPT, and Mistral. Additionally, we propose ORANSight, a Retrieval-Augmented Generation (RAG)-based pipeline that demonstrates superior performance on ORAN-Bench-13K compared to other tested closed-source models. Our findings indicate that current popular LLM models are not proficient in O-RAN, highlighting the need for specialized models. We observed a noticeable performance improvement when incorporating the RAG-based ORANSight pipeline, with a Macro Accuracy of 0.784 and a Weighted Accuracy of 0.776, which was on average 21.55% and 22.59% better than the other tested LLMs.",
+    "authors": [
+      "Pranshav Gajjar",
+      "Vijay K. Shah"
+    ],
+    "published": "2024-07-08T13:07:50+00:00",
+    "updated": "2024-07-13T22:48:44+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2407.06245v2",
+    "entry_url": "http://arxiv.org/abs/2407.06245v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2406.07053v1",
+    "title": "TelecomRAG: Taming Telecom Standards with Retrieval Augmented Generation and LLMs",
+    "summary": "Large Language Models (LLMs) have immense potential to transform the telecommunications industry. They could help professionals understand complex standards, generate code, and accelerate development. However, traditional LLMs struggle with the precision and source verification essential for telecom work. To address this, specialized LLM-based solutions tailored to telecommunication standards are needed. Retrieval-augmented generation (RAG) offers a way to create precise, fact-based answers. This paper proposes TelecomRAG, a framework for a Telecommunication Standards Assistant that provides accurate, detailed, and verifiable responses. Our implementation, using a knowledge base built from 3GPP Release 16 and Release 18 specification documents, demonstrates how this assistant surpasses generic LLMs, offering superior accuracy, technical depth, and verifiability, and thus significant value to the telecommunications field.",
+    "authors": [
+      "Girma M. Yilma",
+      "Jose A. Ayala-Romero",
+      "Andres Garcia-Saavedra",
+      "Xavier Costa-Perez"
+    ],
+    "published": "2024-06-11T08:35:23+00:00",
+    "updated": "2024-06-11T08:35:23+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2406.07053v1",
+    "entry_url": "http://arxiv.org/abs/2406.07053v1",
+    "comment": "7 pages, 2 figures, 3 tables",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2405.17053v2",
+    "title": "WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence",
+    "summary": "The rapid evolution of wireless technologies and the growing complexity of network infrastructures necessitate a paradigm shift in how communication networks are designed, configured, and managed. Recent advancements in Large Language Models (LLMs) have sparked interest in their potential to revolutionize wireless communication systems. However, existing studies on LLMs for wireless systems are limited to a direct application for telecom language understanding. To empower LLMs with knowledge and expertise in the wireless domain, this paper proposes WirelessLLM, a comprehensive framework for adapting and enhancing LLMs to address the unique challenges and requirements of wireless communication networks. We first identify three foundational principles that underpin WirelessLLM: knowledge alignment, knowledge fusion, and knowledge evolution. Then, we investigate the enabling technologies to build WirelessLLM, including prompt engineering, retrieval augmented generation, tool usage, multi-modal pre-training, and domain-specific fine-tuning. Moreover, we present three case studies to demonstrate the practical applicability and benefits of WirelessLLM for solving typical problems in wireless networks. Finally, we conclude this paper by highlighting key challenges and outlining potential avenues for future research.",
+    "authors": [
+      "Jiawei Shao",
+      "Jingwen Tong",
+      "Qiong Wu",
+      "Wei Guo",
+      "Zijian Li",
+      "Zehong Lin",
+      "Jun Zhang"
+    ],
+    "published": "2024-05-27T11:18:25+00:00",
+    "updated": "2024-06-15T07:01:54+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2405.17053v2",
+    "entry_url": "http://arxiv.org/abs/2405.17053v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2405.03122v2",
+    "title": "Automatic Retrieval-augmented Generation of 6G Network Specifications for Use Cases",
+    "summary": "6G Open Radio Access Networks (O-RAN) promises to open data interfaces to enable plug-and-play service Apps, many of which are consumer and business-facing. Opening up 6G access lowers the barrier to innovation but raises the challenge that the required communication specifications are not fully known to all service designers. As such, business innovators must either be familiar with 6G standards or consult with experts. Enabling consistent, unbiased, rapid, and low-cost requirement assessment and specification generation is crucial to the O-RAN innovation ecosystem.\n  Here, we discuss our initiative to bridge service specification gaps between network service providers and business innovators leveraging Large Language Models (LLMs). We first review the state-of-the-art and motivation in 6G plug-and-play services, capabilities, potential use cases and LLMs. We identify an ample innovation space for hybrid use cases that may require diverse and variational wireless functionalities across its operating time. We show that the network specification can be automated and present the first automatic retrieval-augmented network service specification framework for 6G use cases. To enable public acceptance and feedback, a website interface is published for the research and industrial community to experiment with the framework. We hope this review highlights the need for emerging foundation models for this area and motivates researcher engagement and contribution to the community through our framework.",
+    "authors": [
+      "Yun Tang",
+      "Weisi Guo"
+    ],
+    "published": "2024-05-06T02:35:10+00:00",
+    "updated": "2024-10-15T09:13:52+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2405.03122v2",
+    "entry_url": "http://arxiv.org/abs/2405.03122v2",
+    "comment": "7 pages, 6 figures, Submitted to IEEE Comm Magazine for possible publication",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2404.09134v2",
+    "title": "Generative AI Agents with Large Language Model for Satellite Networks via a Mixture of Experts Transmission",
+    "summary": "In response to the needs of 6G global communications, satellite communication networks have emerged as a key solution. However, the large-scale development of satellite communication networks is constrained by the complex system models, whose modeling is challenging for massive users. Moreover, transmission interference between satellites and users seriously affects communication performance. To solve these problems, this paper develops generative artificial intelligence (AI) agents for model formulation and then applies a mixture of experts (MoE) approach to design transmission strategies. Specifically, we leverage large language models (LLMs) to build an interactive modeling paradigm and utilize retrieval-augmented generation (RAG) to extract satellite expert knowledge that supports mathematical modeling. Afterward, by integrating the expertise of multiple specialized components, we propose an MoE-proximal policy optimization (PPO) approach to solve the formulated problem. Each expert can optimize the optimization variables at which it excels through specialized training through its own network and then aggregates them through the gating network to perform joint optimization. The simulation results validate the accuracy and effectiveness of employing a generative agent for problem formulation. Furthermore, the superiority of the proposed MoE-ppo approach over other benchmarks is confirmed in solving the formulated problem. The adaptability of MoE-PPO to various customized modeling problems has also been demonstrated.",
+    "authors": [
+      "Ruichen Zhang",
+      "Hongyang Du",
+      "Yinqiu Liu",
+      "Dusit Niyato",
+      "Jiawen Kang",
+      "Zehui Xiong",
+      "Abbas Jamalipour",
+      "Dong In Kim"
+    ],
+    "published": "2024-04-14T03:44:54+00:00",
+    "updated": "2024-06-29T13:41:36+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2404.09134v2",
+    "entry_url": "http://arxiv.org/abs/2404.09134v2",
+    "comment": "15 pages, 10 figures",
+    "journal_ref": null,
+    "doi": "10.1109/JSAC.2024.3459037"
+  },
+  {
+    "arxiv_id": "2404.08878v2",
+    "title": "Large Language Model Empowered Next-Generation MIMO Networks: Fundamentals, Challenges, and Visions",
+    "summary": "Next-generation Multiple-Input Multiple-Output (MIMO) is expected to be intelligent and scalable. In this paper, we study Large Language Model (LLM)-enabled next-generation MIMO networks. Firstly, we provide an overview of the development, fundamentals, and challenges of the next-generation MIMO. Then, we propose the concept of the generative AI agent, which is capable of generating tailored and specialized contents with the aid of LLM and Retrieval Augmented Generation (RAG). Next, we comprehensively discuss the features and advantages of the generative AI agent framework. More importantly, to tackle existing challenges of next-generation MIMO, we discuss generative AI agent-enabled next-generation MIMO networks from the perspective of performance analysis, signal processing, and resource allocation. Furthermore, we present two compelling case studies that demonstrate the effectiveness of leveraging the generative AI agent for performance analysis in complex configuration scenarios. These examples highlight how the integration of generative AI agents can significantly enhance the analysis and design of next-generation MIMO systems. Finally, we discuss important potential research future directions.",
+    "authors": [
+      "Zhe Wang",
+      "Jiayi Zhang",
+      "Hongyang Du",
+      "Ruichen Zhang",
+      "Dusit Niyato",
+      "Bo Ai",
+      "Khaled B. Letaief"
+    ],
+    "published": "2024-04-13T02:39:36+00:00",
+    "updated": "2025-11-08T12:31:59+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.IT",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2404.08878v2",
+    "entry_url": "http://arxiv.org/abs/2404.08878v2",
+    "comment": "9 pages, 4 figures, 1 table, to appear in Digital Communications and Networks",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2403.09125v5",
+    "title": "Exploring the Capabilities and Limitations of Large Language Models in the Electric Energy Sector",
+    "summary": "Large Language Models (LLMs) as chatbots have drawn remarkable attention thanks to their versatile capability in natural language processing as well as in a wide range of tasks. While there has been great enthusiasm towards adopting such foundational model-based artificial intelligence tools in all sectors possible, the capabilities and limitations of such LLMs in improving the operation of the electric energy sector need to be explored, and this article identifies fruitful directions in this regard. Key future research directions include data collection systems for fine-tuning LLMs, embedding power system-specific tools in the LLMs, and retrieval augmented generation (RAG)-based knowledge pool to improve the quality of LLM responses and LLMs in safety-critical use cases.",
+    "authors": [
+      "Subir Majumder",
+      "Lin Dong",
+      "Fatemeh Doudi",
+      "Yuting Cai",
+      "Chao Tian",
+      "Dileep Kalathi",
+      "Kevin Ding",
+      "Anupam A. Thatte",
+      "Na Li",
+      "Le Xie"
+    ],
+    "published": "2024-03-14T06:17:20+00:00",
+    "updated": "2024-06-20T21:49:47+00:00",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2403.09125v5",
+    "entry_url": "http://arxiv.org/abs/2403.09125v5",
+    "comment": null,
+    "journal_ref": null,
+    "doi": "10.1016/j.joule.2024.05.009"
+  },
+  {
+    "arxiv_id": "2402.01748v2",
+    "title": "Large Multi-Modal Models (LMMs) as Universal Foundation Models for AI-Native Wireless Systems",
+    "summary": "Large language models (LLMs) and foundation models have been recently touted as a game-changer for 6G systems. However, recent efforts on LLMs for wireless networks are limited to a direct application of existing language models that were designed for natural language processing (NLP) applications. To address this challenge and create wireless-centric foundation models, this paper presents a comprehensive vision on how to design universal foundation models that are tailored towards the deployment of artificial intelligence (AI)-native networks. Diverging from NLP-based foundation models, the proposed framework promotes the design of large multi-modal models (LMMs) fostered by three key capabilities: 1) processing of multi-modal sensing data, 2) grounding of physical symbol representations in real-world wireless systems using causal reasoning and retrieval-augmented generation (RAG), and 3) enabling instructibility from the wireless environment feedback to facilitate dynamic network adaptation thanks to logical and mathematical reasoning facilitated by neuro-symbolic AI. In essence, these properties enable the proposed LMM framework to build universal capabilities that cater to various cross-layer networking tasks and alignment of intents across different domains. Preliminary results from experimental evaluation demonstrate the efficacy of grounding using RAG in LMMs, and showcase the alignment of LMMs with wireless system designs. Furthermore, the enhanced rationale exhibited in the responses to mathematical questions by LMMs, compared to vanilla LLMs, demonstrates the logical and mathematical reasoning capabilities inherent in LMMs. Building on those results, we present a sequel of open questions and challenges for LMMs. We then conclude with a set of recommendations that ignite the path towards LMM-empowered AI-native systems.",
+    "authors": [
+      "Shengzhe Xu",
+      "Christo Kurisummoottil Thomas",
+      "Omar Hashash",
+      "Nikhil Muralidhar",
+      "Walid Saad",
+      "Naren Ramakrishnan"
+    ],
+    "published": "2024-01-30T00:21:41+00:00",
+    "updated": "2024-02-07T17:55:11+00:00",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2402.01748v2",
+    "entry_url": "http://arxiv.org/abs/2402.01748v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2401.01835v1",
+    "title": "Concurrent Brainstorming & Hypothesis Satisfying: An Iterative Framework for Enhanced Retrieval-Augmented Generation (R2CBR3H-SR)",
+    "summary": "Addressing the complexity of comprehensive information retrieval, this study introduces an innovative, iterative retrieval-augmented generation system. Our approach uniquely integrates a vector-space driven re-ranking mechanism with concurrent brainstorming to expedite the retrieval of highly relevant documents, thereby streamlining the generation of potential queries. This sets the stage for our novel hybrid process, which synergistically combines hypothesis formulation with satisfying decision-making strategy to determine content adequacy, leveraging a chain of thought-based prompting technique. This unified hypothesize-satisfied phase intelligently distills information to ascertain whether user queries have been satisfactorily addressed. Upon reaching this criterion, the system refines its output into a concise representation, maximizing conceptual density with minimal verbosity. The iterative nature of the workflow enhances process efficiency and accuracy. Crucially, the concurrency within the brainstorming phase significantly accelerates recursive operations, facilitating rapid convergence to solution satisfaction. Compared to conventional methods, our system demonstrates a marked improvement in computational time and cost-effectiveness. This research advances the state-of-the-art in intelligent retrieval systems, setting a new benchmark for resource-efficient information extraction and abstraction in knowledge-intensive applications.",
+    "authors": [
+      "Arash Shahmansoori"
+    ],
+    "published": "2024-01-03T17:01:44+00:00",
+    "updated": "2024-01-03T17:01:44+00:00",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2401.01835v1",
+    "entry_url": "http://arxiv.org/abs/2401.01835v1",
+    "comment": "3 pages, 1 table, double column IEEE journal format paper",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2310.00912v2",
+    "title": "A Resource-efficient FIR Filter Design Based on an RAG Improved Algorithm",
+    "summary": "In modern digital filter chip design, efficient resource utilization is a hot topic. Due to the linear phase characteristics of FIR filters, a pulsed fully parallel structure can be applied to address the problem. To further reduce hardware resource consumption, especially related to multiplication functions, an improved RAG algorithm has been proposed. Filters with different orders and for different algorithms have been compared, and the experimental results show that the improved RAG algorithm excels in terms of logic resource utilization, resource allocation, running speed, and power consumption under various application scenarios. The proposed algorithm introduces a better circuit structure for FIR filters, fully leveraging resource allocation strategies to reduce logic resource consumption. The proposed circuit is faster and more stable, making it suitable for a variety of complex application scenarios.",
+    "authors": [
+      "Mengwei Hu",
+      "Zhengxiong Li",
+      "Xianyang Jiang"
+    ],
+    "published": "2023-10-02T05:58:01+00:00",
+    "updated": "2023-11-23T14:55:06+00:00",
+    "primary_category": "cs.AR",
+    "categories": [
+      "cs.AR",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2310.00912v2",
+    "entry_url": "http://arxiv.org/abs/2310.00912v2",
+    "comment": "4 pages, 3 figures, Conference paper for ICCS (International Conference on Circuits and Systems) 2023",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2305.04802v2",
+    "title": "Random Algebraic Graphs and Their Convergence to Erdos-Renyi",
+    "summary": "A random algebraic graph is defined by a group $G$ with a uniform distribution over it and a connection $σ:G\\longrightarrow[0,1]$ with expectation $p,$ satisfying $σ(g)=σ(g^{-1}).$ The random graph $\\mathsf{RAG}(n,G,p,σ)$ with vertex set $[n]$ is formed as follows. First, $n$ independent vectors $x_1,\\ldots,x_n$ are sampled uniformly from $G.$ Then, vertices $i,j$ are connected with probability $σ(x_ix_j^{-1}).$ This model captures random geometric graphs over the sphere and the hypercube, certain regimes of the stochastic block model, and random subgraphs of Cayley graphs. The main question of interest to the current paper is: when is a random algebraic graph statistically and/or computationally distinguishable from $\\mathsf{G}(n,p)$? Our results fall into two categories. 1) Geometric. We focus on the case $G =\\{\\pm1\\}^d$ and use Fourier-analytic tools. For hard threshold connections, we match [LMSY22b] for $p = ω(1/n)$ and for $1/(r\\sqrt{d})$-Lipschitz connections we extend the results of [LR21b] when $d = Ω(n\\log n)$ to the non-monotone setting. We study other connections such as indicators of interval unions and low-degree polynomials. 2) Algebraic. We provide evidence for an exponential statistical-computational gap. Consider any finite group $G$ and let $A\\subseteq G$ be a set of elements formed by including each set of the form $\\{g, g^{-1}\\}$ independently with probability $1/2.$ Let $Γ_n(G,A)$ be the distribution of random graphs formed by taking a uniformly random induced subgraph of size $n$ of the Cayley graph $Γ(G,A).$ Then, $Γ_n(G,A)$ and $\\mathsf{G}(n,1/2)$ are statistically indistinguishable with high probability over $A$ if and only if $\\log|G|\\gtrsim n.$ However, low-degree polynomial tests fail to distinguish $Γ_n(G,A)$ and $\\mathsf{G}(n,1/2)$ with high probability over $A$ when $\\log |G|=\\log^{Ω(1)}n.$",
+    "authors": [
+      "Kiril Bangachev",
+      "Guy Bresler"
+    ],
+    "published": "2023-05-08T15:55:33+00:00",
+    "updated": "2023-05-09T00:53:32+00:00",
+    "primary_category": "math.PR",
+    "categories": [
+      "math.PR",
+      "cs.DM",
+      "cs.IT",
+      "math.CO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2305.04802v2",
+    "entry_url": "http://arxiv.org/abs/2305.04802v2",
+    "comment": "Abstract shortened to match arXiv requirements",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2304.00837v1",
+    "title": "Disorder-invariant Implicit Neural Representation",
+    "summary": "Implicit neural representation (INR) characterizes the attributes of a signal as a function of corresponding coordinates which emerges as a sharp weapon for solving inverse problems. However, the expressive power of INR is limited by the spectral bias in the network training. In this paper, we find that such a frequency-related problem could be greatly solved by re-arranging the coordinates of the input signal, for which we propose the disorder-invariant implicit neural representation (DINER) by augmenting a hash-table to a traditional INR backbone. Given discrete signals sharing the same histogram of attributes and different arrangement orders, the hash-table could project the coordinates into the same distribution for which the mapped signal can be better modeled using the subsequent INR network, leading to significantly alleviated spectral bias. Furthermore, the expressive power of the DINER is determined by the width of the hash-table. Different width corresponds to different geometrical elements in the attribute space, \\textit{e.g.}, 1D curve, 2D curved-plane and 3D curved-volume when the width is set as $1$, $2$ and $3$, respectively. More covered areas of the geometrical elements result in stronger expressive power. Experiments not only reveal the generalization of the DINER for different INR backbones (MLP vs. SIREN) and various tasks (image/video representation, phase retrieval, refractive index recovery, and neural radiance field optimization) but also show the superiority over the state-of-the-art algorithms both in quality and speed. \\textit{Project page:} \\url{https://ezio77.github.io/DINER-website/}",
+    "authors": [
+      "Hao Zhu",
+      "Shaowen Xie",
+      "Zhen Liu",
+      "Fengyi Liu",
+      "Qi Zhang",
+      "You Zhou",
+      "Yi Lin",
+      "Zhan Ma",
+      "Xun Cao"
+    ],
+    "published": "2023-04-03T09:28:48+00:00",
+    "updated": "2023-04-03T09:28:48+00:00",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2304.00837v1",
+    "entry_url": "http://arxiv.org/abs/2304.00837v1",
+    "comment": "Journal extension of the CVPR'23 highlight paper \"DINER: Disorder-invariant Implicit Neural Representation\". In the extension, we model the expressive power of the DINER using parametric functions in the attribute space. As a result, better results are achieved than the conference version. arXiv admin note: substantial text overlap with arXiv:2211.07871",
+    "journal_ref": null,
+    "doi": null
+  },
+  {
+    "arxiv_id": "2202.10573v1",
+    "title": "Deep Iterative Phase Retrieval for Ptychography",
+    "summary": "One of the most prominent challenges in the field of diffractive imaging is the phase retrieval (PR) problem: In order to reconstruct an object from its diffraction pattern, the inverse Fourier transform must be computed. This is only possible given the full complex-valued diffraction data, i.e. magnitude and phase. However, in diffractive imaging, generally only magnitudes can be directly measured while the phase needs to be estimated. In this work we specifically consider ptychography, a sub-field of diffractive imaging, where objects are reconstructed from multiple overlapping diffraction images. We propose an augmentation of existing iterative phase retrieval algorithms with a neural network designed for refining the result of each iteration. For this purpose we adapt and extend a recently proposed architecture from the speech processing field. Evaluation results show the proposed approach delivers improved convergence rates in terms of both iteration count and algorithm runtime.",
+    "authors": [
+      "Simon Welker",
+      "Tal Peer",
+      "Henry N. Chapman",
+      "Timo Gerkmann"
+    ],
+    "published": "2022-02-17T09:13:35+00:00",
+    "updated": "2022-02-17T09:13:35+00:00",
+    "primary_category": "eess.IV",
+    "categories": [
+      "eess.IV",
+      "cs.LG",
+      "eess.AS",
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2202.10573v1",
+    "entry_url": "http://arxiv.org/abs/2202.10573v1",
+    "comment": "© 2022 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works",
+    "journal_ref": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "doi": "10.1109/ICASSP43922.2022.9746811"
+  }
+]
