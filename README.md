@@ -1,96 +1,45 @@
-# Paper Semantic Search
+# SearchPaperByEmbedding
 
-Find similar papers using semantic search. Supports both local models (free) and OpenAI API (better quality).
+一个用于 **爬取论文 / 招聘信息**，并基于 **向量嵌入（Embedding）做语义检索** 的轻量级工具集。
 
-## Features
+目前主要包含三类功能：
 
-- Request for papers from OpenReview (e.g., ICLR2026 submissions)
-- Semantic search with example papers or text queries
-- Support embedding caching 
-- Embed model support: Open-source (e.g., all-MiniLM-L6-v2) or OpenAI
+- 从 **arXiv / IEEE / ICLR** 等来源抓取论文信息，并保存为 JSON
+- 从 **大连理工大学就业信息网** 抓取招聘信息，并保存为 CSV
+- 使用 Embedding 对论文文本做 **语义搜索 / 筛选**
 
-## Quick Start
+---
+
+## 📂 项目结构（主要文件说明）
+
+>（只列出核心、有用的文件，方便你和别人快速理解）
+
+| 文件 / 目录 | 说明 |
+|------------|------|
+| `Crawl4arxiv.py` | 爬取 arXiv 论文的脚本（按关键词检索，保存为 JSON） |
+| `Crawl4IEEE.py` | 爬取 IEEE 相关论文 / 文献的脚本（按关键词检索，保存为 JSON） |
+| `CrawlworkDalian.py` | 爬取大连理工大学就业信息网的招聘数据，输出 CSV |
+| `crawl.py` | 通用爬虫逻辑或工具函数（视你代码实际而定，可在注释中再细化） |
+| `search.py` | 基于嵌入向量（Embedding）的语义检索核心逻辑 |
+| `demo.py` | 简单使用示例（调用搜索函数，演示如何用 Embedding 检索） |
+| `iclr2026_papers.json` | ICLR 2026 相关论文的示例数据（爬虫输出样例） |
+| `rag_communications_arxiv.json` | 通信领域 + RAG 相关论文的示例数据 |
+| `rag_wireless_arxiv.json` | 无线通信 + RAG 相关论文的示例数据 |
+| `dalian_jobs_dlut.csv` | 大连地区单位招聘信息示例数据（由 `CrawlworkDalian.py` 生成） |
+| `dalian_orgs_from_dlut_career.csv` | 从 DLUT 就业平台抽取的单位信息示例 |
+| `requirements.txt` | Python 依赖列表 |
+| `LICENSE` | 开源协议（当前为 MIT 或其他，你可按实际内容为准） |
+| `README.md` | 项目说明文档（你正在看的这个） |
+
+---
+
+## 🛠 环境与依赖安装
+
+本项目基于 Python 开发，建议使用 **Python 3.9+**（你当前的环境为 `PaperSearchEmbedding` 也可以继续用）。
+
+### 1. 克隆/下载代码（本地已有可跳过）
 
 ```bash
-pip install -r requirements.txt
-```
+git clone https://github.com/your-name/SearchPaperByEmbedding-main.git
+cd SearchPaperByEmbedding-main
 
-### 1. Prepare Papers
-
-```python
-from crawl import crawl_papers
-
-crawl_papers(
-    venue_id="ICLR.cc/2026/Conference/Submission",
-    output_file="iclr2026_papers.json"
-)
-```
-
-### 2. Search Papers
-
-```python
-from search import PaperSearcher
-
-# Local model (free)
-searcher = PaperSearcher('iclr2026_papers.json', model_type='local')
-
-# OpenAI model (better, requires API key)
-# export OPENAI_API_KEY='your-key'
-# searcher = PaperSearcher('iclr2026_papers.json', model_type='openai')
-
-searcher.compute_embeddings()
-
-# Search with example papers that you are interested in
-examples = [
-    {
-        "title": "Your paper title",
-        "abstract": "Your paper abstract..."
-    }
-]
-
-results = searcher.search(examples=examples, top_k=100)
-
-# Or search with text query
-results = searcher.search(query="interesting topics", top_k=100)
-
-searcher.display(results, n=10)
-searcher.save(results, 'results.json')
-```
-
-
-
-## How It Works
-
-1. Paper titles and abstracts are converted to embeddings
-2. Embeddings are cached automatically
-3. Your query is embedded using the same model
-4. Cosine similarity finds the most similar papers
-5. Results are ranked by similarity score
-
-## Cache
-
-Embeddings are cached as `cache_<filename>_<hash>_<model>.npy`. Delete to recompute.
-
-## Example Output
-
-```
-================================================================================
-Top 100 Results (showing 10)
-================================================================================
-
-1. [0.8456] Paper a
-   #12345 | foundation or frontier models, including LLMs
-   https://openreview.net/forum?id=xxx
-
-2. [0.8234] Paper b
-   #12346 | applications to robotics, autonomy, planning
-   https://openreview.net/forum?id=yyy
-```
-
-## Tips
-
-- Use 1-5 example papers for best results, or a paragraph of description of your interested topic
-- Local model is good enough for most cases
-- OpenAI model for critical search (~$1 for 18k queries)
-
-If it's useful, please consider giving a star~
