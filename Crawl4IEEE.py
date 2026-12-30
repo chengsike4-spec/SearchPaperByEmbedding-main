@@ -1,11 +1,15 @@
+import os
 import requests
 
-API_KEY = "gwtwj7z29y4muv3afnn8qu2c"   # 换成你自己的那串 key
 BASE_URL = "https://ieeexploreapi.ieee.org/api/v1/search/articles"
 
 def search_ieee(query, max_results=20):
+    api_key = os.environ.get("IEEE_XPLORE_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("Please set the IEEE_XPLORE_API_KEY environment variable before running this script.")
+
     params = {
-        "apikey": API_KEY,
+        "apikey": api_key,
         "format": "json",
         "querytext": query,
         "max_records": max_results,
